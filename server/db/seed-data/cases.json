@@ -1,0 +1,954 @@
+[
+ {
+  "title": "At innovere innovation - En sociologisk løsning på fremtidens innovationsbehov på Afdeling for Karkirurgi",
+  "challengeDescription": "Et konkret forslag til, hvordan Afdeling for Karkirurgi i Region Hovedstaden bedst muligt understøtter innovation uden at den at forringe den daglige drift på afdelingen. Ifølge vores casestillere er der et behov for organisatorisk at understøtte udviklingen af en inunovationskultur og at aktivere og udvikle innovationskompetencer blandt de ansatte.\nFokus på fire aspekter af afdelingens problem med at indfrie ambitionen:\n1. Uklarhed omkring og manglende accept af innovationsbegrebet\n2. Manglende motivation for, tid og overskud til at deltage i innovationsarbejde\n3. Uindfriet potentiale for mere forskelligartet innovation\n4. Manglende systematik ift. patientperspektivet\n\nProblemformulering:\nHvordan kan vi kvalificere, hvad innovation er, og hvordan det kan udføres, på en håndgribelig,\nhverdagslig og inspirerende måde?",
+  "importanceDescription": "I en tid med flere ældre, mangel på sundhedspersonale, mindre ungdomsårgange samt flere\nkomplekse sygdomme i takt med vores stigende levealder, er sundhedssektoren under pres. På\nsamme tid er sundhedssektoren præget af besparelser og risiko for forringelser i behandlinger.\nHvis det i fremtiden ønskes, at sundhedssektoren skal kunne leve op til\nde samme eller øgede krav og kunne løse fremtidens udfordringer, er der altså noget der tyder på, at\nsektoren bliver nødt til i stigende grad at tænke i nye baner - og ikke mindst at være god til at tænke\ni nye baner.\nDet kan betyde, at innovation skal blive en kerneopgave på lige fod med de eksisterende i\nfremtidens danske sundhedsvæsen, hvilket i december 2023 blev anbefalet af Life Science Rådet til\nregeringens kommende strategi for området (Life Science Rådet 2023:8).",
+  "freeText": "",
+  "dataText": "Surveydata\nObservationer \nInterviews",
+  "sector": "PUBLIC",
+  "organizationType": "HOSPITAL",
+  "createdAt": "2025-12-17T08:26:14.608Z",
+  "updatedAt": "2025-12-17T08:26:14.608Z",
+  "contactName": "Lars Jensen",
+  "contactEmail": "lars.jensen@example.dk",
+  "contactTitle": "Koordinator",
+  "contactOrganization": "Region Testsjælland Hospital",
+  "contactPublic": true,
+  "tags": [
+   "Innovationskompetencer",
+   "Hospitalsvæsen",
+   "Personale",
+   "Innovationsværktøj"
+  ],
+  "barriers": [
+   "Ingen forringelse af den daglige drift på afdelinge",
+   "Ansatte har en bestemt opfattelse og forståelse af innovation, som er demotiverende for deres deltagelse i og initiering af innovationsprojekter"
+  ],
+  "solutions": [
+   {
+    "title": "Ikke navngivet",
+    "solutionDescription": "Løsningsforslaget er et værktøj, der på en håndgribelig, hverdagslig og inspirerende måde forsøger at bidrage til en fælles forståelsesramme omkring innovation og understøtte de ansatte i at tage stilling til og deltage i innovation.\r\nLøsningsforslaget er et fysisk produkt i form af en pjece, der i tilgængelige termer forklarer\r\ninnovation og innovationsprocessen fra inspiration til implementering, så de ansatte har bedre\r\nbetingelser for at aflæse og deltage i den type processer. Pjecen består af fire elementer og fokuserer\r\nsærligt på de første to overordnede faser i innovation - inspiration og idéudvikling:\r\n1. Fælles ramme for innovation\r\n2. En model til at systematisere innovationsprocessen\r\n3. Et empathy map til patientinddragelse\r\n4. Innovationsøvelser",
+    "freeText": "Test af løsningsforslaget:\r\nStillede værktøjet til rådighed som prototype, uden at give det synderligt meget kontekst eller forklaring. Dette gjorde vi for at få medarbejdernes umiddelbare reaktion på vores løsning og for at få en forståelse for, hvorvidt værktøjet kunne stå alene. Vi oplevede, at det muliggjorde, at personalet kunne italesætte, hvad de (ikke) syntes fungerede ved værktøjet. Et konkret eksempel på en indsigt, der kom til udtryk i testen er, at personalet var positivt indstillet på at blive introduceret for en design thinking-inspireret model, men at det ikke gav mening for dem at kalde det design thinking. I stedet skulle den omdøbes til\r\ndens funktion for, at den blev mere håndgribelig og i højere grad blev målrettet det sprog, der blev brugt på afdelingen. Titlen gik derfor fra “Design thinking - hvad er det?” til “Systematisér din innovationsproces”",
+    "isTested": true,
+    "testingText": "Efter afprøvningen har vi i begrænset omfang redigeret dele af prototypen for at imødekomme\r\npersonalets feedback. Vi understreger i den forbindelse, at forslaget i sin nuværende form er\r\nmidlertidigt og illustrativt. Det er ment til at fremvise formatet og eksemplificere, hvad det kunne\r\nbestå af, og hvordan det kunne se ud.",
+    "createdAt": "2025-12-17T08:46:16.674Z",
+    "updatedAt": "2025-12-17T08:46:16.674Z",
+    "authorRef": 1,
+    "categories": [
+     "PRODUCT"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Fremtidens innovationsbehov på Afdeling for Karkirurgi",
+  "challengeDescription": "Casen har til formål at tilvejebringe et konkret forslag til, hvordan Afdeling for Karkirurgi i Region Hovedstaden bedst muligt understøtter innovation uden at forringe den daglige drift på afdelingen. Ifølge casestillerne er der et behov for organisatorisk at understøtte udviklingen af en innovationskultur og at aktivere og udvikle innovationskompetencer blandt de ansatte. Projektet tager udgangspunkt i, at der blandt ansatte stadig er en vis uvished omkring, hvordan innovation kan oversættes til praksis i en hverdag, hvor den enkelte patient og ikke organisationen som helhed er omdrejningspunktet.\n\nProblemformulering: Hvordan kan vi kvalificere, hvad innovation er, og hvordan det kan udføres, på en håndgribelig, hverdagslig og inspirerende måde?",
+  "importanceDescription": "Sundhedssektoren står over for flere ældre, mangel på sundhedspersonale, mindre ungdomsårgange samt flere komplekse sygdomme. Hvis sundhedssektoren fremover skal kunne leve op til de samme eller øgede krav, tyder meget på, at sektoren i stigende grad bliver nødt til at tænke i nye baner. På Afdeling for Karkirurgi er det et strategisk mål at blive en “mønsterafdeling for behovsdreven sundhedsinnovation”. Samtidig viser projektet, at innovation endnu ikke er integreret som et fælles anliggende i hverdagen på afdelingen, og at der fortsat er udfordringer med at skabe fælles forståelse, motivation og systematik i innovationsarbejdet.",
+  "freeText": "",
+  "dataText": "Interviews, observationer, survey, spørgeskemaundersøgelser, workshops, dokumentanalyse.",
+  "sector": "PUBLIC",
+  "organizationType": "HOSPITAL",
+  "createdAt": "2026-11-18T13:02:56.270Z",
+  "updatedAt": "2026-11-18T13:19:17.266Z",
+  "contactName": "Mads Hansen",
+  "contactEmail": "mads.hansen@example.dk",
+  "contactTitle": "Koordinator",
+  "contactOrganization": "Region Testsjælland Hospital",
+  "contactPublic": true,
+  "tags": [
+   "Sundhedsvæsen",
+   "Sundhedsinnovation",
+   "Innovation i praksis",
+   "Innovationskompetencer"
+  ],
+  "barriers": [
+   "Mangel på tid",
+   "Innovationsbegrebets uklarhed og negative konnotationer",
+   "Oplevelse af innovationsprocessen som forvirrende og overvældende",
+   "Organisatorisk patientinddragelse er udfordrende",
+   "Manglende accept og anerkendelse af innovationsbegrebet blandt dele af personalet",
+   "Manglende motivation, tid og overskud til at deltage i innovationsarbejde",
+   "Uindfriet potentiale for mere forskelligartet innovation",
+   "Manglende systematik i forhold til patientperspektivet"
+  ],
+  "solutions": [
+   {
+    "title": "At innovere innovation",
+    "solutionDescription": "Løsningsforslaget er et innovationsværktøj i form af en fysisk pjece, som personalet på Afdeling for Karkirurgi kan anvende, når de ønsker viden om innovation og inspiration til innovationsprocessen. Pjecen skal på en håndgribelig, hverdagslig og inspirerende måde bidrage til en fælles forståelsesramme omkring innovation og understøtte de ansatte i at tage stilling til og deltage i innovation. Værktøjet består af fire elementer:\r\n\r\n1) Fælles ramme for innovation.\r\n2) En model til at systematisere innovationsprocessen.\r\n3) Et empathy map til patientinddragelse.\r\n4) Innovationsøvelser.",
+    "freeText": "Implementeringen forudsætter vedligeholdelse og en tovholderfunktion, eksempelvis via et kommende innovationsudvalg. Værktøjet skal være så konkret og praksisnært som muligt og tilpasses det sprog, medarbejderne anvender i hverdagen. Derudover peger projektet på behovet for at afklare graden af patientinddragelse og sikre, at patientperspektivet ikke bliver symbolsk. Endelig fremhæves det som vigtigt, at innovationsarbejdet kan integreres i eksisterende arbejdsgange uden at øge belastningen på personalet eller udfordre den daglige drift. Implementeringen skal derfor tage højde for forskelle i engagement blandt medarbejdere og de eksisterende ressourcemæssige begrænsninger på afdelingen.",
+    "isTested": true,
+    "testingText": "Løsningsforslaget blev afprøvet blandt sygeplejersker med og uden ledelsesansvar på afdelingen den 18. december 2023. Personalet fik præsenteret en prototype af værktøjet uden megen kontekst for at undersøge deres umiddelbare reaktioner. Afprøvningen gav blandt andet indsigt i, at der var behov for konkrete øvelser, flere eksempler og et sprog, der passede bedre til afdelingens hverdag. Der blev eksempelvis foreslået at omdøbe “Design Thinking” til mere praksisnære betegnelser. Feedbacken blev efterfølgende indarbejdet i løsningen",
+    "createdAt": "2026-11-18T13:15:10.929Z",
+    "updatedAt": "2026-11-18T13:15:10.929Z",
+    "authorRef": 4,
+    "categories": [
+     "Innovationsværktøj",
+     "PRODUCT"
+    ]
+   }
+  ]
+ },
+ {
+  "title": " Unge gymnasieelevers brug af puff bars ",
+  "challengeDescription": "Dette projekt er interesseret i at belyse, hvad der karakteriserer unges forbrug af puff bars, samt udvikle en intervention i samarbejde med forebyggere fra SSP-samarbejdet, der har til formål at nedbringe brugen blandt unge på gymnasiet. I de seneste år er der sket en stigning i unges brug af ulovligt solgte e-cigaretter herunder puff bars. Brugen af puff bars er en adfærd, der er stærkt problematisk, da det er yderst sundhedsskadeligt og relateret til kriminelle aktiviteter på illegale online markeder.\n\nProblemformulering: Hvilke barrierer ligger til grund for at reducere forbruget af puff bars blandt unge på gymnasiale uddannelser, og hvordan kan en intervention, varetaget af SSP-konsulenter, påvirke de unge til at foretage den ønskede adfærdsændring?",
+  "importanceDescription": "Børn og unges stigende forbrug af engangsvapes som puff bars er særligt problematisk af to grunde. Som det er med alle nikotinprodukter, er puff bars stærkt sundhedsskadelige og vanedannende. Eftersom ulovlige puff bars distribueres på illegale markeder, er der meget lidt regulering, hvad angår produktets kemikalier og nikotinniveauer. Det betyder dels at puff bars præcise indhold er ukendt, men yderst sundhedsskadelig, og dels at mindreårige udsættes for et højt indhold af nikotin, der gør dem stærkt afhængige. Det eksponerer børn og unge for afhængighed af nikotin tidligt i livet. Som beskrevet foregår meget køb og salg via kriminelle dealere på online illegale markeder. Det betyder at mindreårige bliver en del af en kriminel aktivitet uden nødvendigvis at være klar over det",
+  "freeText": "Projektet er udviklet i dialog med lektor fra Sociologisk Institut, Jakob Demant, der står bag forskningsprojektet ”GRIP – Interventions in Grey-zone online markets for Illicit Puffbars and related tobacco products: A development and feasibility study”. Formålet med GRIP-projektet er at forebygge børn og unges online køb af puff bars.",
+  "dataText": "Survey, ekspertinterviews, fokusgruppeinterviews, interventionsworkshop.",
+  "sector": "PUBLIC",
+  "organizationType": "MUNI",
+  "createdAt": "2026-11-27T13:31:34.322Z",
+  "updatedAt": "2026-11-27T13:43:49.098Z",
+  "contactName": "Anne Jørgensen",
+  "contactEmail": "anne.joergensen@example.dk",
+  "contactTitle": "Udviklingschef",
+  "contactOrganization": "Testrup Kommune",
+  "contactPublic": true,
+  "tags": [
+   "Nikotinforbrug",
+   "Ungdomsuddannelser",
+   "Forebyggelse",
+   "Risikoadfærd"
+  ],
+  "barriers": [
+   "Nemt at skjule for voksne og nemme at anvende",
+   "Nye elever introduceres til niktotinadfærden af ældre elever",
+   "Neutralisering af risici",
+   "Situationel og fælleskabsorienteret adfærd",
+   "Sundhed er ikke SSP-konsulenternes kernefaglighed",
+   "En løftet pegefinger gør det mere spændende",
+   "Et begrænset samarbejde mellem SSP og gymnasiale uddannelser"
+  ],
+  "solutions": [
+   {
+    "title": "Et 'puff' i den rigtige retning",
+    "solutionDescription": "Vi foreslår en SSP-faciliteret workshop om nikotinkultur for de ældre tutorer, der står for de nye førsteårselevers introforløb. Workshoppen består af en halv dags blanding af dialogbaseret og scenariebaseret undervisning. Indholdet skal fremme en refleksion over kortsigtede konsekvenser, både i forhold til sundhed og i forhold til eksponering for kriminelle markeder samt refleksion over den ansvarsrolle, man har som tutor. Til slut udformes en kontrakt blandt tutorerne om, hvordan man er en god rollemodel omkring nikotinkultur.\r\n\r\nTutorerne præsenteres for scenarier, der omhandler forskellige risici forbundet med brugen af nikotinprodukter. Gennem denne dialog opfordres tutorerne til at reflektere over deres indflydelse og ansvar i etableringen af en sund nikotinkultur hos de nye elever. Som afslutning på workshoppen, uddeler SSP en skabelon til en kontrakt, som tutorerne skal udfylde i fællesskab.",
+    "freeText": "Fokus vil især være på, om tutorerne accepterer præmissen, da interventionens virkning afhænger af deres velvilje og motivation til at bære den ud blandt førsteårseleverne. Interventionen står og falder med tutorerne, og det er derfor vigtigt at afprøve, hvordan man bedst motiverer følelsen af et fælles ansvar.\r\n\r\nImplementeringen af interventionen vil i første omgang skulle foregå på ét testgymnasium.\r\n\r\nSelve implementeringen skal ske som led og i samspil med gymnasiets i forvejen eksisterende tutorordning, og inden tutorerne starter et introforløb op.\r\n\r\nDa SSP-samarbejdet og tutorordningen er de bærende elementer i interventionen, har de fleste institutioner et godt udgangspunkt for at interventionen ville kunne implementeres gnidningsfrit. Samtidig er indholdet i workshoppen fleksibelt, så det kan tilpasses det enkelte gymnasium og den nikotintrend, der dominerer det pågældende år.",
+    "isTested": true,
+    "testingText": "Til interventionsworkshoppen afholdt af GRIP med diverse forebyggere deltog vi blandt andet med det formål at kunne præsentere ideen om en tutorworkshop og andre idéer, som et led i gruppebrainstorms. Her fik vi mulighed for kort mundtlig feedback. Dette lå til grund for en efterfølgende første revision af interventionsidéer, hvormed vi konkluderede at der var positive forventninger til et ung-til-ung initiativ.",
+    "createdAt": "2026-11-27T13:36:03.382Z",
+    "updatedAt": "2026-11-27T13:36:03.382Z",
+    "authorRef": 4,
+    "categories": [
+     "PROCESS",
+     "Workshop"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Ung Megafon og Ungeinddragelse i Gentofte Kommune ",
+  "challengeDescription": "Ung Megafon er et nyopstartet, eksperimenterende projekt i Gentofte Kommune, hvor unge mellem 13 og 25 år bidrager med perspektiver til kommunens ungepolitik. Projektet er organiseret omkring interne møder, arbejdsgrupper og fire årlige møder med borgmesteren, direktøren og kultur- og ungechefen. Barriereanalysen viser samtidig, at Ung Megafon også har værdi som fællesskab og som en arena for udvikling af demokratisk selvtillid. Deltagerne oplever at få sociale relationer, læring og erfaring med politisk deltagelse, selvom den oplevede indflydelse varierer.\n\nProjektet identificerer et problem bestående i, at forskellige aktører har forskellige forståelser af, hvad Ung Megafon skal og kan, hvilket medvirker til mindre indflydelse. De unge deltagere ønsker at gøre en forskel og blive hørt, mens deres rolle i praksis primært forbliver rådgivende. De forskellige forståelser understreger, at der er et reelt problem, da de unge \"kan lyttes til, men ikke skal lyttes til\". Problemet kommer særligt til udtryk i møderne mellem borgmesteren og Ung Megafon, hvor der identificeres størst mulighed for at optimere forskellige elementer, som kan medføre øget indflydelse for Ung Megafon på Gentofte Kommunes ungepolitik inden for eksisterende kommunale strukturer.\n\nProblemformulering: Hvordan kommer forskelle i forventningerne til Ung Megafons formål og agenda til udtryk hos henholdsvis de unge deltagere, koordinatoren for Ung Megafon, kultur- og ungechefen i Gentofte Kommune samt Gentoftes borgmester, og hvordan kan Ung Megafons indsigter i højere grad blive anvendt i Gentofte Kommunes ungepolitik?",
+  "importanceDescription": "Forskellige forventninger til Ung Megafons formål, og det at Ung Megafons input ikke bliver anvendt i kommunens ungepolitik, kan medføre konsekvenser for både Gentofte Kommune og Ung Megafon. Eksisterende litteratur peger på, at deltagere kan blive frustrerede af, at deres deltagelse ikke fører til reel indflydelse på kommunens ungepolitik, hvilket i sidste ende kan medføre, at de mister motivationen for at deltage. Samtidig er der risiko for, at deltagerne kan blive brugt som legitimering og en form for falsk belæg ude i virkeligheden. Kultur- og ungechefen beskriver desuden, at Ung Megafons eksistensberettigelse afhænger af deltagernes opbakning til projektet og relevansen af deres input. Projektet vil ikke eksistere, hvis de unge ikke ønsker at deltage.",
+  "freeText": "",
+  "dataText": "Interviews, deltagerobservationer, feltobservationer, tekstmateriale.",
+  "sector": "PUBLIC",
+  "organizationType": "MUNI",
+  "createdAt": "2026-11-18T12:33:12.955Z",
+  "updatedAt": "2026-11-27T13:51:28.242Z",
+  "contactName": "Anne Pedersen",
+  "contactEmail": "anne.pedersen@example.dk",
+  "contactTitle": "Innovationskonsulent",
+  "contactOrganization": "Testrup Kommune",
+  "contactPublic": false,
+  "tags": [
+   "Samskabelse",
+   "Borgerinddragelse",
+   "Demokratisk deltagelse",
+   "Ungepolitik"
+  ],
+  "barriers": [
+   "Forskellige forståelser af Ung Megafons formål og agenda blandt deltagere, koordinator, kultur- og ungechef og borgmester.",
+   "Risiko for symbolsk deltagelse frem for reel indflydelse.",
+   "Manglende klare forventninger og rollefordelinger.",
+   "Utilstrækkelig forberedelse inden borgmestermøder.",
+   "Manglende klar dagsorden og mødeansvarlig.",
+   "Deltagernes input går ofte i mange retninger og risikerer at gå tabt.",
+   "Magtforhold, hvor politikerne fortsat har den endelige beslutningskompetence."
+  ],
+  "solutions": [
+   {
+    "title": "At hjælpe de unges stemme ind i det politiske rum",
+    "solutionDescription": "Der er udviklet en brugerrejse med konkrete forslag til forandring af Ung Megafons forberedelse og tilgang til borgmestermøder. Løsningen er designet til at blive anvendt af koordinatoren og videreformidlet til deltagerne. Formålet er at øge Ung Megafons og deltagernes indflydelse på Gentofte Kommunes ungepolitik inden for de eksisterende kommunale strukturer. Forandringsidéen indebærer blandt andet, at der på forhånd udarbejdes en overordnet agenda og rollefordeling til møderne, at emner i højere grad matches med de aktuelle politiske temaer, at forberedelsen af borgmestermøder begynder tidligere, og at deltagerne hjælpes med at udarbejde dagsordener og udpege en mødeansvarlig. Løsningen har til formål at minimere risikoen for, at Ung Megafons pointer går tabt eller fejltolkes.",
+    "freeText": "Effekten af løsningen vurderes vanskelig at måle direkte. Projektet peger på deltagertilslutning som en mulig indikator på, om deltagerne oplever indflydelse. Implementeringen afhænger af, at koordinatoren videreformidler og omsætter materialet i praksis. Endvidere afhænger den langsigtede succes af, om Ung Megafon fortsat modtager økonomisk støtte og bliver en del af kommunens fremtidige prioriteringer. Projektet fremhæver også, at løsningen ikke alene kan løse problemet med manglende indflydelse, da dette kræver bredere ændringer i kommunale strukturer og magthierarkier.",
+    "isTested": true,
+    "testingText": "Første led i testningen bestod i at præsentere prototypen for koordinatoren for Ung Megafon. Der blev efterspurgt feedback på, hvorvidt observationer og analytiske pointer stemte overens med hans opfattelse, samt om forandringsidéerne kunne implementeres i praksis. Koordinatoren gav positiv feedback og vurderede, at de analytiske pointer ramte \"spot-on\". Han udtrykte, at han ville implementere forandringsidéerne hurtigst muligt og arbejde videre med deltagerne om, hvordan de potentielt kan få mere indflydelse.",
+    "createdAt": "2026-11-18T12:45:50.733Z",
+    "updatedAt": "2026-11-18T12:45:50.733Z",
+    "authorRef": 4,
+    "categories": [
+     "Brugerrejse",
+     "PROCESS",
+     "Forandringsmodel"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Manglen på mænd i sygeplejerskefaget",
+  "challengeDescription": "Vi har identificeret, at Københavns Professionshøjskole (KP) oplever problemer med at tiltrække mandlige studerende til sygeplejerskeuddannelsen. Problemet beskrives som et paradoks, hvor køn betyder noget, samtidig med, at køn ikke betyder noget for de studerendes selvforståelse og uddannelsesvalg. Rekruttering af mandlige studerende har været et vedvarende problem for uddannelsen i mange år uden synlige forbedringer. Problemet er særligt presserende for KP, som ønsker at forstå, hvorfor den skæve kønsfordeling fortsætter, og hvordan flere mandlige studerende kan tiltrækkes til uddannelsen.\n\nProblemformulering: Hvordan forstår studerende kønsnormer på sygeplejerskeuddannelsen på Københavns Professionshøjskole, og hvilke barrierer skaber denne forståelse for, hvordan uddannelsen tiltrækker mandlige studerende?",
+  "importanceDescription": "De danske professionshøjskoler står overfor et generelt rekrutteringsproblem. Mindre ungdomsårgange og færre interesserede ansøgere gør det sværere for professionshøjskolerne at uddanne nok professionelle til at løfte de fire store fag: sygeplejerske, socialrådgiver, pædagog og lærer. Siden 2020 har sygeplejerskeuddannelserne haft færre optagne end de normerede pladser, hvilket kan have konsekvenser for økonomien og i sidste ende kan medføre kvalitetsnedskæringer på uddannelsen. Manglen på sygeplejersker er veldokumenteret, og der er allerede i dag en betydelig mangel på uddannede sygeplejersker. En bedre kønsbalance kan potentielt øge interessen og tilgangen til uddannelsen, hvilket kan bidrage til at afhjælpe denne mangel på fagprofessionelle i fremtiden.",
+  "freeText": "",
+  "dataText": "Interviews, observationer, dokumentanalyse, litteraturgennemgang, møder med opdragsgiver.",
+  "sector": "PUBLIC",
+  "organizationType": "UNIVERSITY",
+  "createdAt": "2026-11-27T13:41:56.277Z",
+  "updatedAt": "2026-11-27T13:44:35.708Z",
+  "contactName": "Mette Rasmussen",
+  "contactEmail": "mette.rasmussen@example.dk",
+  "contactTitle": "Innovationskonsulent",
+  "contactOrganization": "Testby Universitet",
+  "contactPublic": false,
+  "tags": [
+   "Sygeplejerskeuddannelse",
+   "Køn",
+   "Rekruttering",
+   "Arbejdsmarkedssegregering",
+   "Sundhedssektoren"
+  ],
+  "barriers": [
+   "Manglende strategisk indsats, der specifikt fokuserer på at ændre kønsfordelingen.",
+   "Manglende strategisk målsætning er en barriere for, at sygeplejerskeuddannelsen ikke formår at tiltrække flere mandlige studerende.",
+   "Samfundsnormer og stereotyper om sygeplejerskefaget.",
+   "En væsentlig barriere for at tiltrække flere mandlige ansøgere til sygeplejerskeuddannelsen er de kønsstereotyper, der klassificerer faget som et kvindefag.",
+   "Den lave andel af mandlige studerende på sygeplejerskeuddannelsen bliver selvforstærkende."
+  ],
+  "solutions": [
+   {
+    "title": "Fra Nom til Nye Veje",
+    "solutionDescription": "Vi har udarbejdet et løsningsforslag til ledelsen, som består af to dele. Den første del fokuserer på at synliggøre kompleksiteten af paradokset til ledelsen, hvilket vi gør ved en visualisering af paradokset, som tager afsæt i Wendy K. Smith & Marianne W. Lewis’ dynamiske ligevægtsmodel. I den anden del leverer vi et praktisk værktøj i form af en handleplan, der både adresserer det nuværende paradoks på sygeplejerskeuddannelsen og som kan tilpasses til fremtidige udfordringer. I praksis bliver løsningsforslaget overleveret gennem en workshop med ledelsen på sygeplejerskeuddannelsen på KP",
+    "freeText": "Vi blev i den sammenhæng gjort opmærksomme på, at vores løsning var nødt til at være mere håndgribelig og indeholde konkrete eksempler.\r\nDe øvelser, vi har planlagt i workshoppen har til hensigt at vække en ejerskabsfølelse, der er essentiel for, om løsningsforslaget er levedygtigt, og øvelsen udgør derfor også et succeskriterium for, hvor godt løsningsforslaget passer til uddannelsens behov.\r\nVi sætter sygeplejerskeuddannelsen i gang med processen, men det er op til uddannelsen at vedligeholde det og dermed forene deres visioner med praksis, restriktioner og ressourcer på en bæredygtig måde.",
+    "isTested": true,
+    "testingText": "For at sikre dette har vi afprøvet vores løsningsforslag med vores opdragsgiver, hvor vi beskrev, hvordan vi forestiller os at facilitere workshoppen. Her blev det bekræftet, at løsningen skal være så konkret og praksisorienteret som muligt. Vi modtog blandt andet gode råd om at gøre oplægget mere forståeligt for et publikum med begrænset viden om sociologisk kønsteori.",
+    "createdAt": "2026-11-27T13:49:16.038Z",
+    "updatedAt": "2026-11-27T13:49:16.038Z",
+    "authorRef": 4,
+    "categories": [
+     "PROCESS",
+     "Workshop"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Kriseberedskab i Danmark",
+  "challengeDescription": "BorgerBeredskabets nuværende format når ikke ud til den brede befolkning. Vi skal dermed finde en mere simpel og konkret løsning, der indtænkes i befolkningens hverdagsaktiviteter, for at håndtere de ovenstående problematikker.\n\nProblemformulering: Hvordan kan Borgerberedskabet gøre kriseforberedelse til en hverdagspraksis for den danske befolkning?",
+  "importanceDescription": "Det øgede fokus på krig, kriser og beredskab blev startskuddet på en samfundsmæssig samtale om, hvorvidt kriseforberedelse er relevant eller ej for den enkelte borger. Projektets problemstilling tager afsæt i netop denne samtale og en undren om, hvordan den danske befolkning forholder sig til Beredskabsstyrelsens anbefaling om at lave hjemmeberedskab, og hvad befolkningen reelt gør for at forberede sig på kriser.",
+  "freeText": "",
+  "dataText": "Deltagende observation af kurser, e-læring, møder med casestiller, research af hjemmeside, kursusevalueringer, intranet for frivillige, sociale medier, undervisningsmateriale, litteratursøgning.",
+  "sector": "PUBLIC",
+  "organizationType": "STATE",
+  "createdAt": "2026-11-27T14:23:22.839Z",
+  "updatedAt": "2026-11-27T14:23:22.839Z",
+  "contactName": "Kasper Pedersen",
+  "contactEmail": "kasper.pedersen@example.dk",
+  "contactTitle": "Udviklingschef",
+  "contactOrganization": "Styrelsen for Testdata",
+  "contactPublic": false,
+  "tags": [
+   "Kriseforberedelse",
+   "Hjemmeberedskab"
+  ],
+  "barriers": [
+   "Medarbejderressourcer",
+   "Økonomiske ressourcer",
+   "Befolkningsgruppen under 50 år"
+  ],
+  "solutions": [
+   {
+    "title": "Hverdagsrobust til at klare dig i tre døgn?",
+    "solutionDescription": "Vores løsningsforslag er struktureret omkring to centrale spor. \r\n\r\n1) Det første spor fokuserer på, hvordan BorgerBeredskabet kan formidle og kommunikere deres viden på en mere enkel og tilgængelig måde. \r\n2) Det andet spor adresserer anvendelsen af forskellige kommunikationskanaler, som BorgerBeredskabet kan bruge mere strategisk, herunder digitale platforme og deres netværk af frivillige medarbejdere.\r\n\r\nDa vores udgangspunkt har været at normalisere viden om kriser, har vi udarbejdet en indkøbsliste som vores produkt. Vores idé fungerer anderledes end den eksisterende praksis i BorgerBeredskabets som hovedsageligt fokuserer på deres kurser. Formålet med indkøbslisten er at eksemplificere, hvordan BorgerBeredskabet kan formidle deres viden i en form, der er mere hverdagslig og let at anvende.\r\nDen fysiske formidling i Model 2 fokuserer på at skabe et alternativ til vidensformidling om kriseparathed gennem kurset \r\n\r\n‘Klar dig selv i 3 døgn’. Det kan være fysisk formidling i form af eksempelvis pop-up stande på uddannelsesinstitutioner eller arbejdspladser, hvor de frivillige uddeler indkøbslisten. Den digitale formidling fokuserer på at øge BorgerBeredskabets synlighed på digitale platforme, herunder både deres hjemmeside og profiler på sociale medier.",
+    "freeText": "Den mundtlige feedback kan ikke stå alene, og vores prototype af indkøbslisten skal stadig testes for at finde ud af, om den fungerer i praksis og har den intenderede effekt. BorgerBeredskabet ser først den endelige prototype den 14. januar 2025, hvor rapporten er afleveret, og deres feedback på denne er derfor ikke med i rapporten eller i testen.",
+    "isTested": true,
+    "testingText": "I vores innovationsproces har vi udviklet forskellige idéer og prætotyper, som vi har fremlagt og testet for BorgerBeredskabet med henblik på at få feedback. Deres input og mundtlige feedback har givet os muligheden for at justere vores idéer og endelige løsningsforslag. Vi sørger i den sammenhæng for at have de identificerede barrierer in mente, således løsningen ikke blot baseres på positiv feedback og er urealistisk at opnå for BorgerBeredskabet.",
+    "createdAt": "2026-11-27T14:26:28.434Z",
+    "updatedAt": "2026-11-27T14:26:28.434Z",
+    "authorRef": 4,
+    "categories": [
+     "PRODUCT"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Sopras inddragende undervisning i LA2",
+  "challengeDescription": "Sopra ønsker vores perspektiver og løsningsforslag til, hvordan LA2 metodens kernebegreb om et dobbeltsidet perspektiv bedst kan reflekteres i et inddragende undervisningsforløb. Dette ønske udspringer bl.a. af, at to erfarne undervisere i efteråret 2024 har gjort sig konkrete erfaringer med de udfordringer, som den inddragende undervisning kan indebære. Disse erfaringer udgør et centralt element i vores problemforståelse, da vi anser dem som symptomatiske for en større og mere kompleks problemstilling ift. at arbejde med flere vidensperspektiver og magtasymmetri i et undervisningsrum i socialpsykiatrien.\n\nPå baggrund af ovenstående finder vi det meningsfuldt at opstille følgende problemformulering, som afsæt for vores innovative arbejde:\n\nProblemformulering: Hvordan kan Sopra-konsulenterne skabe et trygt og inddragende undervisningsforløb i LA2 metoden, der ligestiller deltagernes erfaringer og vidensperspektiver?",
+  "importanceDescription": "Problemformuleringen reflekterer den værdibaserede ambition i Sopra samt LA2-metodens intention om at ligestille erfaringer og vidensperspektiver. Samtidig retter den vores opmærksomhed mod det innovationspotentiale, vi finder ifm. muligheden for at gøre det inddragende undervisningsforløb mere trygt og tilgængeligt for deltagergrupper.",
+  "freeText": "",
+  "dataText": "10 kvalitative interviews, et feltarbejde, observerede en undervisningsdag, dybdegående interviews.",
+  "sector": "PRIVATE",
+  "organizationType": "COMPANY",
+  "createdAt": "2026-11-27T14:34:41.718Z",
+  "updatedAt": "2026-11-27T14:34:41.718Z",
+  "contactName": "Mette Hansen",
+  "contactEmail": "mette.hansen@example.dk",
+  "contactTitle": "Koordinator",
+  "contactOrganization": "Testfirma ApS",
+  "contactPublic": true,
+  "tags": [
+   "Undervisning",
+   "Socialpsykiatrien",
+   "Tryghed",
+   "Ligestilling",
+   "Viden"
+  ],
+  "barriers": [
+   "LA2 metodens ambition om ligestilling af erfaringer og vidensperspektiver i et rum med (ofte præ-defineret) magtasymmetri.",
+   "Elementer i den inddragende undervisning kan virke både inkluderende og ekskluderende.",
+   "En mangel på systematiske procedurer i Sopra for rammesætning af den inddragende undervisning.",
+   "Varierende ressourcer på det socialfaglige område."
+  ],
+  "solutions": [
+   {
+    "title": "Ligestilling og magt i den danske socialpsykiatri",
+    "solutionDescription": "Vores løsning består kort fortalt i, at vi involverer os i at videreudvikle den eksisterende ramme om det inddragende undervisningsforløb i LA2. Vores løsning sigter efter at imødekomme det reelle problem ved at balancere de forskellige integrerede paradokser i undervisningen samt at reducere uklarheder og misforståelser mellem forskellige hensyn og parter i den inddragende undervisning. Det er afgørende at slå fast, at vi med ramme mener en helhedsorienteret, struktureret og skalerbar proces, som faciliterer en forberedende forventningsafstemning inden LA2 undervisningens opstart og et opsamlende forløb, der adresserer eventuelle udfordringer efter undervisningen.\r\n\r\nSamskabelsesprocessen med Sopra har konkret igangsat udviklingen af: En ny opstartsproces for samarbejdet mellem lederen af den socialpsykiatriske institution, herunder et afklarende formøde mellem underviser og leder, hvor det bliver muligt bl.a. at afstemme og afklare forventninger til hvem, der deltager i undervisningen under hvilke forudsætninger.\r\nEn forberedende øvelse, dvs. et konkret fysisk produkt, som deltagerne kan modtage og lave før undervisningens start.\r\n\r\nEt feedback-loop, hvorigennem deltagernes refleksioner fra den forberedende øvelse overleveres til underviseren.",
+    "freeText": "Vi er bevidste om, at de forskellige dimensioner af vores løsning ikke direkte adresserer alle de problemstillinger, som vi identificerede ifm. de følelsesmæssige påvirkninger borgerne kan opleve under og efter undervisningen. Dette valg er truffet på baggrund af overvejelser om projektets realistiske omfang. Vi anser desuden den forberedende del som et oplagt startsted for Sopra ift. at arbejde med rammen. Det er vigtigt for os at understrege, at vi ikke anser den forberedende del som mere tungtvejende end udviklingen af en løsning på de problemstillinger, der relaterer sig til undervisningens efterfølgende forløb.",
+    "isTested": true,
+    "testingText": "I den afsluttende samskabelsesfase fremlagde vi vores bud på en pretotype for en ny opstartsproces og en forberedende øvelse. Det gjorde vi med henblik på at gøre Sopra i stand til selv at udarbejde kvalificerede prototyper. Desuden diskuterede vi muligheden for, at Sopra kan teste prototyperne ved at præsentere dem for deres vejlederkorps og netværk af certificerede praktikere og undervisere i LA2.",
+    "createdAt": "2026-11-27T14:38:34.423Z",
+    "updatedAt": "2026-11-27T14:38:34.423Z",
+    "authorRef": 4,
+    "categories": [
+     "PROCESS",
+     "PRODUCT"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "SSP-samarbejdet i Gentofte Kommune",
+  "challengeDescription": " SSP-samarbejdet har til formål at skabe trygge rammer og reducere risikoen for, at børn og unge udvikler problemer som kriminalitet, misbrug eller social isolation (Gentofte Kommune 2023; Mehlbye et al. 2019). Selvom SSP-samarbejdet har til hensigt at forebygge ungdomskriminalitet, kan indsatsen medføre utilsigtede konsekvenser for de børn og unge, der indsatsens målgruppe. Forskning viser, at borgere, der modtager hjælp gennem velfærdssystemet, risikerer at opleve stigmatisering og marginalisering. Dette gælder også for de børn og unge, som er målgruppen for SSP-samarbejdet. Her risikerer de kriminalpræventive indsatser at stigmatisere målgruppen som kriminelle eller afvigende. Det kan påvirke både deres egen selvopfattelse og andres opfattelse af dem,  hvilket kan øge risikoen for yderligere afvigende adfærd (Schur 1971; Creaney 2012). På baggrund af denne teoretiske forståelse ønsker casestiller, at vi undersøger, hvordan Gentofte Kommunes SSP-samarbejde kan lave kriminalpræventivt arbejde uden at stigmatisere målgruppen. \n\nProblemformulering: Hvilke modsætninger præger SSP-medarbejdernes forståelse af stigmatisering i Gentofte Kommune, og hvordan kan samarbejdet understøtte en synergi på tværs af faglige og strukturelle grænser?\n",
+  "importanceDescription": "Kriminalpræventivt arbejde sigter mod at reducere kriminalitet i samfundet ved både at forebygge, at personer begår kriminalitet, og at bryde gentagen kriminel adfærd. Særligt inden for ungdomskriminalitet spiller kriminalpræventivt arbejde en vigtig rolle ved at mindske børn og unges risikoadfærd.\n\nEffektiv kriminalitetsforebyggelse kræver et stærkt tværfagligt samarbejde blandt medarbejdere med forskellige kompetencer og tilgange. Dog er det nuværende samarbejde ofte begrænset til møder med operationelle og handlingsorienterede formål. Med dette materiale ønsker vi at styrke samarbejdet ved at skabe rammerne for fælles refleksion og dialog. Eftersom medarbejdernes divergerende perspektiver ofte hverken italesættes eller anerkendes, har materialet særligt fokus på at synliggøre fordelene ved hver medarbejders tilgang, samt hvordan de kan komplementere hinanden og nuancere det kriminalpræventive arbejde.",
+  "freeText": "",
+  "dataText": "Interviewmateriale med otte SSP-aktører, interviews med fire praktikere, interview med en SSP-medarbejder, interview med lederen af Vangede Ungdomsklub, seks uformelle interviews med unge",
+  "sector": "MULTI_PARTNERSHIP",
+  "organizationType": "MUNI",
+  "createdAt": "2026-11-27T14:42:19.055Z",
+  "updatedAt": "2026-11-27T14:51:36.040Z",
+  "contactName": "Sofie Hansen",
+  "contactEmail": "sofie.hansen@example.dk",
+  "contactTitle": "Innovationskonsulent",
+  "contactOrganization": "Testrup Kommune",
+  "contactPublic": false,
+  "tags": [
+   "Kriminalitetsforebyggelse",
+   "Stigmatisering",
+   "Tværfaglighed"
+  ],
+  "barriers": [
+   "Der mangler en italesættelse og drøftelse af komplekse problemstillinger som stigmatisering.",
+   "SSP-konsulenten divergerende opfattelser og erfaringer.",
+   "Manglen på en forståelsesramme, der både omfatter praktiske og faglige elementer.",
+   "§115 møderne en barriere for drøftelse af mere generelle problemstillinger som stigmatisering.",
+   "Medarbejdernes synspunkter og erfaringer forbliver isolerede, og potentielle synergier går tabt."
+  ],
+  "solutions": [
+   {
+    "title": "Mellem teori og praksis",
+    "solutionDescription": "Løsningsforslaget er et mødemateriale, som SSP-samarbejdet kan anvende til at drøfte komplekse problemstillinger, såsom stigmatisering. Materialet er imidlertid designet til at kunne anvendes løbende i møder, der omhandler komplekse problemstillinger i kriminalpræventivt arbejde. Det kunne således også være køns- eller etnicitetsbias. Vi har valgt denne tilgang, da vi med udgangspunkt i empirien finder det plausibelt, at der er andre komplekse problemstillinger, som medarbejderne endnu ikke har italesat, og hvor der findes divergerende opfattelser og tilgange. Med få tilpasninger og justeringer fra lederens side kan materialet dermed blive en integreret del af SSP-samarbejdet og skabe langvarig værdi.\r\n\r\nVi foreslår, at to ud af de fire årlige møder erstattes med projektets nye mødeformat. Vores valg af netop disse møder skyldes to årsager. For det første er det her, at flest medarbejdere deltager samtidig. Det giver mulighed for, at så mange erfaringer og synspunkter som muligt kan bringes i spil og skabe gensidig værdi, samtidig med at flest mulige aktører får indsigt i disse. For det andet har dette møde ikke et lige så udpræget operationelt og handlingsorienteret formål som eksempelvis §115-møderne, men er i højere grad rettet mod at styrke det tværsektorielle samarbejde.",
+    "freeText": "Ideelt set ønsker vi selv at gennemføre denne test, men Gentofte Kommune havde ikke mulighed for at samle medarbejderne til et møde. Derfor foreslår vi, at medarbejderne på det første møde tester prototypen. Denne test skal således kun udføres på det første møde, mens mødeformatets punkt 4 om opsummering og feedback er en integreret del af formatet.\r\n\r\nSelvom vi vurderer, at løsningsforslaget både er realiserbart og levedygtigt, er der væsentlige barrierer, der kan udfordre en succesfuld implementering. I vores interviews er det tydeligt, at alle medarbejderne tillægger størst værdi til SSP-konsulenten faglige viden. Løsningsforslagets demokratiske tilgang udfordrer hermed den eksisterende struktur ved at tildele begge tilgange lige værdi.",
+    "isTested": true,
+    "testingText": "For at give SSP-konsulenten en konkret forståelse af, hvordan løsningsforslaget kan tage form, udvikler vi en pretotype baseret på ”fake-door-”teknikken, hvor vi tester det indledende interesse-niveau for et endnu ikke udviklet produkt. Herigennem tydeliggør vi en latent problematik i organisationen og indhenter hendes umiddelbare reaktion på, hvorvidt løsningen kan skabe værdi for SSP-samarbejdet. Hun bekræfter imidlertid, at vores løsningsforslag er ønskværdigt, og vi vælger derfor at arbejde videre med denne.\r\n\r\nPå baggrund af den overordnede feedback fra fase fem udvikler vi endnu en pretotype, som kan fungere som et værktøj til at indhente mere konkret feedback. Vi arrangerer derfor et møde med lederen af SSP-samarbejdet i Gentofte Kommune for at undersøge, hvordan vi kan gøre løsningen både realiserbar og ressourcemæssig levedygtig.",
+    "createdAt": "2026-11-27T14:49:53.064Z",
+    "updatedAt": "2026-11-27T14:49:53.064Z",
+    "authorRef": 4,
+    "categories": [
+     "PRODUCT"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Rigshospitalets støttefunktion til overlevere af hjertestop",
+  "challengeDescription": "Hjerteafdelingen på Rigshospitalet har oprettet et støttetilbud (Arytmi-klinikken) for overlevere af hjertestop, hvor specialistsygeplejersker står til rådighed med rådgivning og behandling, med henblik på at mindske disse senfølger. Det er imidlertid et problem for Arytmi-klinikken, at overleverne af hjertestop sjældent tager kontakt. I denne opgave har vi undersøgt, hvordan innovations- og design thinking metoder kan bruges til at afdække, hvordan vi får patienterne til at benytte tilbuddet.\n\nProblemformulering: Hvordan kan Arytmi-klinikken hjælpe OAH til at benytte klinikkens støttetilbud?",
+  "importanceDescription": "Forskningen viser, at ca. 50% af overlevere af hjertestop oplever langsigtede udfordringer som angst og depression og op mod 25% får PTSD-symptomer. Forskning viser, at støtte og information til overlevere af hjertestop, efter de er udskrevet fra hospitalet, er afgørende for overleverens livskvalitet et år efter udskrivelse.",
+  "freeText": "",
+  "dataText": "Kvantitativt datasæt\nFokusgruppeinterviews\nEkspertinterviews med specialistsygeplejersker",
+  "sector": "PUBLIC",
+  "organizationType": "HOSPITAL",
+  "createdAt": "2026-11-27T15:00:11.705Z",
+  "updatedAt": "2026-11-27T15:00:11.705Z",
+  "contactName": "Ida Nielsen",
+  "contactEmail": "ida.nielsen@example.dk",
+  "contactTitle": "Projektleder",
+  "contactOrganization": "Region Testsjælland Hospital",
+  "contactPublic": true,
+  "tags": [
+   "Rådgivning",
+   "Sundhed"
+  ],
+  "barriers": [
+   "Manglende kendskab til klinikken",
+   "Informationsoverload ved udskrivning",
+   "Oplevelsen af afsluttet forløb",
+   "Manglende viden om PTSD",
+   "Mangelfuld kommunikation"
+  ],
+  "solutions": [
+   {
+    "title": "Støtte til hjertestoppatienter",
+    "solutionDescription": "Gennem en barriereanalyse har vi identificeret, at Arytmi-klinikkens nuværende kommunikation af støttetilbuddet ikke er tydelig nok. Den eneste reelle kontaktinformation som patienterne får til Arytmi-klinikken, er i form af et visitkort, som udleveres ved udskrivelsen, relativt kort tid efter hjertestop tilfældet. Vi ønsker derfor at re-designe deres visitkort for at komprimere relevant information samt tydeligere at kommunikere klinikken og dens formål. Dette er med henblik på at øge antallet af OAH-henvendelser, før potentielle traumereaktioner udvikler sig til PTSD.\r\n\r\nVi anbefaler, at navnet på klinikken ændres til Hjerteforbindelsen, for at gøre navnet mindre teknisk og mere nærværende. Navnet skal skabe en association til en telefonisk forbindelse og samtidig udtrykke budskabet om forbindelsen mellem det kropslige (hjertet) og sindet.",
+    "freeText": "",
+    "isTested": true,
+    "testingText": "Vi har udarbejdet en ny udgave af Arytmi-klinikkens nuværende visitkort. Inden en færdig prototype af visitkortet kan testes hos målgruppen, har vi udviklet en “pretotype” til at teste idéen om produktet og dets funktion. Vi henter her inspiration fra Stanford University's “Basic Pretotyping Techniques”, og vi tager udgangspunkt i imposterteknikken og infiltratorteknikken.\r\n\r\nEfter ønske fra casestiller udleveres visitkortet fortsat under indlæggelse - eller ved udskrivelsessamtalen. Vi ser ikke noget problem i at OAH modtager visitkortet på dette tidspunkt, dog er vi bekymrede for at det drukner i øvrig vigtig information. Klinikken har en opfølgningssamtale med OAH 2 måneder efter, og vi foreslår at de udleverer visitkortet igen til denne samtale. Dette lille tiltag skal sikre at OAH igen gøres opmærksom på telefonens funktion.\r\n\r\nKonkret vil en succesfuld implementering af løsningen indebære, at andelen der ringer ind til Arytmi-klinikken stiger. Derfor anbefaler vi klinikken, at de indsamler data på, hvor mange OAH, der ringer inden det nye visitkort implementeres, og efter implementeringen, for at måle effekten.",
+    "createdAt": "2026-11-27T15:03:22.252Z",
+    "updatedAt": "2026-11-27T15:03:22.252Z",
+    "authorRef": 4,
+    "categories": [
+     "PRODUCT"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Øget ungedeltagelse i Scleroseforeningen",
+  "challengeDescription": "Scleroseforeningen oplever et vedvarende ønske fra unge pårørende om flere målrettede tilbud. Alligevel er deltagelsen i de eksisterende tilbud begrænset.\n\nDerfor er vores undersøgelsesspørgsmål: Hvordan kan Scleroseforeningen øge tilslutningen til weekendophold for unge pårørende inden for foreningens eksisterende organisatoriske rammer?\n\n",
+  "importanceDescription": "Fordi de unge pårørende i høj grad giver udtryk for at de gerne vil have mulighed for at have det fællesskab, der er muligt igennem foreningen. De er glade for tilbuddene og ville ønske, at der var endnu flere. De vil gerne have endnu bedre mulighed for at snakke med andre og spejle sig i andre, der også har en nær med Sclerose. Derfor er det positivt at bidrage til at skabe det rum og give de muligheder.\nOg så fordi det er en prioritet for foreningen at være en forening, der også tilbyder muligheder og plads til pårørende, og det vil de gerne have endnu mere fokus på.",
+  "freeText": "Vi er i samarbejde med casestiller gået videre med en bredere strategi omkring, hvordan vi kan skabe synlighed blandt unge pårørende, så vi laver noget kommunikation der er målrettet de unge pårørende for at skabe opmærksomhed  (og til forældre, der kan sprede budskabet videre).\n\nJeg kunne ikke oprette gennem KU-mail. Gruppens KU-brugernavne er: MPV903, RNG922 & LVK430\n",
+  "dataText": "Vi har indsamlet data fra fire kilder for at få indsigt i behov, barrierer og drømme for weekendophold og foreningsliv for unge pårørende.\n\n1. Workshop fra 2025, der tilbød en masse input og erfaringer om tilbud til pårørende\n\n2. Brugerrejse og desk-research, med en gennemgang af hjemmesiden og lignende tilbud fra andre foreninger\n\n3. Survey med evaluering af aktuel ungecamp, der giver indblik i erfaringer og læring fra den første ungecamp for 15-18 årige.\n\n4. Interview med ungeambassadører der åbnede for samtaler om det aktuelle tilbud, barriere for deltagelse, tanker om foreningen og drømme om tilbud.\n",
+  "sector": "PRIVATE",
+  "organizationType": "NGO",
+  "createdAt": "2026-12-06T21:21:15.578Z",
+  "updatedAt": "2026-12-06T21:21:15.578Z",
+  "contactName": "Frederik Christensen",
+  "contactEmail": "frederik.christensen@example.dk",
+  "contactTitle": "Specialkonsulent",
+  "contactOrganization": "Foreningen Testhjælp",
+  "contactPublic": true,
+  "tags": [
+   "Fællesskab",
+   "Foreningsliv",
+   "Tilhørsforhold",
+   "Sundhed"
+  ],
+  "barriers": [
+   "De kender ikke til tilbuddene",
+   "de ved ikke foreningen også er for dem/de identificerer sig ikke med foreningen",
+   "Det kan være overvældende/utrygt at deltage i første omgang",
+   "Transport og begrænset tid"
+  ],
+  "solutions": [
+   {
+    "title": "Målrettet kommunikation til unge pårørende ",
+    "solutionDescription": "Vi har udviklet en bredere strategi, der skal understøtte en øget deltagelse gennem både kommunikation og en online aktivitet blandt unge pårørende. Det indebærer blandt andet oprettelsen af en Instagram-profil målrettet unge pårørende og et socialt online event i begyndelsen af 2027. Instagram'en er en instagramprofil til unge pårørende - @Ungpårørende_sclerose, der skal drives både af medarbejdere i Scleroseforeningen og af unge frivillige (ungeambassadører) i foreningen. Onlineeventet er et arrangement med fokus på at skabe forbindelser blandt pårørende, så de i fremtiden vil deltage i flere arrangementer.\r\n\r\nDesuden vil vi fremhæve tre konkrete elementer fra vores kommunikationsindsats.\r\n\r\nDet første er en plakat, som skal hænges op i lokalafdelingerne og deles bredt på hjemmesiden og på sociale medier. Plakaten indeholder en QR-kode, der leder videre til information om foreningens tilbud til unge pårørende.\r\n\r\nDet andet er en pjece, der skal uddeles på lokalafdelingernes årsmøder rundt om i landet i starten af året. Desuden vil den også være tilgængelig ved andre arrangementer osv. Formålet er at gøre det tydeligt, at Scleroseforeningen også har tilbud målrettet unge pårørende, og at de kan finde information om fællesskaber og aktiviteter via QR-koden på pjecen.\r\n\r\nDet tredje er et synligt anerledes indstik i medlemsmagasinet. Det skal være i form af et lille minimagasin. Da medlemsmagasinet allerede sendes ud til alle foreningens medlemmer flere gange årligt, kan vi her bruge den eksisterende kommunikationskanal. Ideen er, at forældrene kan tage indstikket ud og give det direkte videre til deres unge pårørende. Det skal således virke som en lille del af foreningen, der er tydeligt kommunikeret til de pårørende; her vil der stå arrangementer, personlige fortællinger, kontaktmuligheder mm. På den måde forsøger vi også at aktivere forældrene som et vigtigt bindeled til de unge, samtidig med at vi udnytter foreningens eksisterende kommunikationskanaler til at gøre tilbuddene mere synlige og målrettede.\r\n",
+    "freeText": "I foreningen og blandt ledelsen er der generel stor opbakning og positivitet omkring implementeringen af løsningen både i forhold til engagement og ressourcer!",
+    "isTested": false,
+    "testingText": "Løsningsforslagene er blevet kvalificeret gennem feedback fra vores casestiller samt en projektmedarbejder og en kommunikationsmedarbejder fra foreningen, som vil være centrale i en implementering.\r\n\r\nDeres input har hjulpet os med at tilpasse forslagene til organisationens praksis og eksisterende arbejdsgange. For eksempel blev det foreslået, at pjecen kan distribueres gennem lokalafdelingernes årsmøder, og at eventet i højere grad skulle være online end offline. På den måde har vi forsøgt at udvikle løsninger, der både imødekommer målgruppens behov og samtidig kan lade sig gøre inden for foreningens rammer.\r\n\r\nTesten har dog primært handlet om relevansen og implementerbarheden af forslagene. Vi har ikke haft mulighed for at afprøve dem i praksis og undersøge, om de faktisk fører til, at flere unge pårørende deltager i foreningens tilbud. Det vil kræve en efterfølgende implementering og evaluering.",
+    "createdAt": "2026-12-06T21:49:39.655Z",
+    "updatedAt": "2026-12-06T21:49:39.655Z",
+    "authorRef": 15,
+    "categories": [
+     "Synlighed",
+     "Information",
+     "PRODUCT"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Skrøblighed blandt hjemløse",
+  "challengeDescription": "SundhedsTeamet er bevidst om den øgede og tidlige skrøbelighed blandt mennesker i hjemløshed. De har selv undersøgt forskningen på området og fundet Edmonton Frailty Scale som et muligt screeningsredskab, men oplever udfordringer med at anvende det i praksis. I sidste ende er SundhedsTeamet interesseret i, hvordan de kan opnå en bedre og mere nuanceret forståelse af patientgruppens skrøbelighed. ",
+  "importanceDescription": "Mennesker i hjemløshed oplever ofte komplekse sundhedsmæssige og sociale udfordringer, og skrøbelighed kan optræde betydeligt tidligere end i den øvrige befolkning. Samtidig er eksisterende redskaber ikke nødvendigvis tilpasset målgruppens særlige livsbetingelser. En bedre forståelse af, hvordan skrøbelighed kommer til udtryk blandt mennesker i hjemløshed, kan derfor bidrage til, at SundhedsTeamet bedre kan imødekomme patienternes behov. ",
+  "freeText": "Gennem projektet har vores problemforståelse ændret sig fra at fokusere på implementeringen af et screeningsredskab til at betragte SundhedsTeamets eksisterende ekspertviden som en central ressource. Vores løsningsforslag tager derfor udgangspunkt i at understøtte, fastholde og videreudvikle denne viden gennem faglig refleksion. Ambitionen er at systematisere viden om skrøbelighed uden at standardisere selve patientmødet eller begrænse sygeplejerskernes faglige skøn. Vi har på den baggrund udviklet en digital refleksionslogbog. ",
+  "dataText": "Vores dataindsamling har bestået af observationer af patientmøder med forskellige sygeplejersker fra SundhedsTeamet, løbende dialog og opsamlingsmøder med teamet samt et interview med Kirkens Korshær. Derudover har vi gennem desk research undersøgt eksisterende forskning om skrøbelighed blandt mennesker i hjemløshed, screeningsredskaber og håndteringsstrategier. Dataindsamlingen har løbende bidraget til at udfordre og kvalificere vores problemforståelse og udviklingen af vores løsningsforslag. ",
+  "sector": "PUBLIC",
+  "organizationType": "Sundhedsteam",
+  "createdAt": "2026-12-07T08:10:05.263Z",
+  "updatedAt": "2026-12-07T08:10:05.263Z",
+  "contactName": "Søren Kristensen",
+  "contactEmail": "soeren.kristensen@example.dk",
+  "contactTitle": "Udviklingschef",
+  "contactOrganization": "Testorganisation",
+  "contactPublic": false,
+  "tags": [
+   "Skrøblighed",
+   "Udsathed",
+   "Hjemløse",
+   "Sundhedsteam",
+   "Hverdagsinnovation",
+   "reflektionslog"
+  ],
+  "barriers": [
+   "Uforudsigelighed",
+   "Relation og tillid",
+   "Dokumentationsbyrde",
+   "Lovgivning og journalføring",
+   "Databeskyttelse"
+  ],
+  "solutions": [
+   {
+    "title": "SundhedsTeamets refleksionsbank ",
+    "solutionDescription": "Vores løsningsforslag er en digital refleksionsbank, der tager udgangspunkt i SundhedsTeamets eksisterende ekspertviden om skrøbelighed blandt mennesker i hjemløshed.\r\n\r\nGennem åbne refleksionsspørgsmål efter patientmøder får sygeplejerskerne mulighed for at fastholde deres faglige erfaringer, identificere tilbagevendende mønstre og dele relevante indsigter med resten af teamet.\r\n\r\nRefleksionerne kan kategoriseres tematisk, genbesøges og markeres til fælles faglig drøftelse.\r\n\r\nFormålet er at understøtte en fælles og mere nuanceret forståelse af skrøbelighed ved at systematisere praksisbaseret viden uden at standardisere selve patientmødet eller begrænse sygeplejerskernes faglige skøn.\r\n\r\nLøsningen er udviklet som en foreløbig digital prototype i Microsoft Lists.",
+    "freeText": "Løsningens værdiskabelse afhænger af, om sygeplejerskerne oplever den som fagligt relevant og realistisk at anvende i deres eksisterende praksis.\r\n\r\nCentrale opmærksomhedspunkter er tidsforbrug, dokumentationsbyrde, spørgsmålenes åbenhed, organisatorisk ejerskab og databeskyttelse.\r\n\r\nRefleksionsbanken er ikke tænkt som et screeningsredskab eller et parallelt patientjournalsystem. Fokus er på faglig læring frem for dokumentation af individuelle patientforløb.\r\n\r\nEn eventuel implementering kræver derfor også en afklaring af de tekniske, juridiske og organisatoriske rammer.",
+    "isTested": false,
+    "testingText": "Løsningen ønskes afprøvet i SundhedsTeamets eksisterende praksis, hvor sygeplejerskerne efter et patientmøde får mulighed for at anvende refleksionslogbogen.\r\n\r\nEfter afprøvningen gennemføres en kort feedbacksamtale med fokus på spørgsmålenes relevans, brugervenlighed, tidsforbrug og oplevet faglig værdi.\r\n\r\nVi ønsker særligt at undersøge, om logbogen bidrager til nye faglige refleksioner eller fastholdelse af eksisterende erfaringer, og om den kan integreres i hverdagen uden at skabe en unødig dokumentationsbyrde.\r\n\r\nPå baggrund af feedbacken vil løsningen blive justeret og eventuelt afprøvet igen.",
+    "createdAt": "2026-12-07T08:48:28.436Z",
+    "updatedAt": "2026-12-07T08:48:28.436Z",
+    "authorRef": 16,
+    "categories": [
+     "Digital innovation",
+     "Vidensdeling",
+     "Faglig reflektion",
+     "Ekspertviden",
+     "Organisatorisk læring",
+     "Praksisbaseret viden"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Lægeprojektet i Københavns Kommune",
+  "challengeDescription": "Vores projekt tager afsæt i følgende problemstilling: Hvilke udfordringer og barrierer præger det interne samarbejde blandt socialfaglige medarbejdere, og hvordan kan et innovativt løsningsforslag sikre en mere bæredygtig praksis? Vores case er et socialfagligt team på fem medarbejdere, som alle er en del af Lægeprojektet, et projekt forankret i Københavns Kommune.",
+  "importanceDescription": "De socialfaglige medarbejderes interne samarbejde er afgørende for Lægeprojektets nuværende kvalitet, fremtidige drift og videre udvidelse samt medarbejdernes glæde. Projektet er kendetegnet ved komplekse borgerforløb, høj grad af metodefrihed og geografisk adskilte arbejdspladser. I en sådan organisatorisk kontekst bliver en stærk teamfølelse, struktureret vidensdeling og et fælles fagligt fundament ikke blot et supplement, men en forudsætning for at kunne levere en sammenhængende og kvalificeret indsats på tværs af projektet. På baggrund af ovenstående viden, vurderer vi, at hvis de nuværende udfordringer i samarbejdet ikke adresseres, kan det få betydelige konsekvenser for projektets bæredygtighed.",
+  "freeText": "En central og stigende udfordring i Danmark er manglen på praktiserende læger. Særligt i Københavns Kommune har lægedækningen i flere år været presset. Samtidig er borgernes problemstillinger i hovedstadsområdet ofte komplekse og rækker ud over klassiske somatiske udfordringer til også at omfatte sociale og psykiske problematikker. Denne situation peger på et tydeligt behov for at aflaste de praktiserende læger samt gøre det mere attraktivt at drive praksis i udsatte boligområder. Som svar herpå har Københavns Kommune etableret Lægeprojektet, hvor socialfaglige medarbejdere skal støtte og aflaste lægerne i sager, hvor borgernes udfordringer rækker ud over det somatiske og sundhedsfaglige.",
+  "dataText": "Interviews med tre socialfaglige medarbejdere og tre praktiserende læger\nEn dagslang feltobservation\nMøder\nWorkshop",
+  "sector": "PUBLIC",
+  "organizationType": "Kommunalt Samarbejde",
+  "createdAt": "2026-12-09T14:48:30.294Z",
+  "updatedAt": "2026-12-09T14:48:30.294Z",
+  "contactName": "Louise Nielsen",
+  "contactEmail": "louise.nielsen@example.dk",
+  "contactTitle": "Specialkonsulent",
+  "contactOrganization": "Testorganisation",
+  "contactPublic": true,
+  "tags": [
+   "Lægeprojektet",
+   "Borgerforløb",
+   "Kommune",
+   "Sundhedssektoren",
+   "Udsathed"
+  ],
+  "barriers": [
+   "Personbåren metodetilgang",
+   "Manglende struktur for vidensdeling",
+   "Manglende teamfølelse",
+   "Fragmenteret samarbejde"
+  ],
+  "solutions": [
+   {
+    "title": "Det Fælles Faglige Kompas",
+    "solutionDescription": "Løsningsforslaget har til formål at adressere de identificerede barrierer ved at styrke teamfølelsen, skabe bedre struktur for vidensdeling og balancere den personbårne metodetilgang, og dermed bidrage til et mere bæredygtigt team. Med dette udgangspunkt har vi udviklet et løsningsforslag, som vi kalder det Fælles Faglige Kompas. Løsningen består af et styringsværktøj, der samler medarbejderne om et fælles fagligt fundament og skaber øget struktur i vidensdeling på tværs af teamet. Kompasset er inddelt i fire “verdenshjørner”, der hver har sin egen overskrift: manglende struktur for vidensdeling, manglende teamfølelse og en personbåren metodetilgang samt viden fra workshoppen. Hvert hjørne beskriver centrale principper, som medarbejderne kan navigere efter i deres samarbejde og i mødet med borgerne.",
+    "freeText": "På baggrund af tidslige begrænsninger, har det ikke været muligt at gennemføre flere abduction sequences med medarbejderne. I stedet har vi udviklet en løsning, hvor medarbejderne selv kan udvikle og teste produktet. Opdateringsmøderne har til formål at sikre, at den iterative proces fortsætter uden vores hjælp, og dermed at vores løsningsforslag forankres efter samarbejde og fortsætter med at være relevant og levende.\r\nDa teamet ikke har en leder tæt på i hverdagen, blev vi opmærksomme på, at vedligeholdelse kun kan lykkes, hvis ansvaret deles internt i teamet. I dag er mange af teamets aktiviteter båret af få medarbejderes initiativ. Det kan være sårbart, hvis ansvaret var hos én person. For at undgå denne sårbarhed har vi derfor valgt, at ansvaret for opdateringen af det Fælles Faglige Kompas fordeles fra møde til møde.",
+    "isTested": true,
+    "testingText": "På baggrund af vores empiriindsamling, afholdte vi afslutningsvis en workshop med tre socialfaglige medarbejdere, hvor de aktivt bidrog til udviklingen og test af idéen af det innovative løsningsforslag. Den afholdte workshop fungerede derfor som en test af vores idé, idet vi her kunne afprøve, om medarbejderne faktisk kunne og ville arbejde med en fælles, principbåret tilgang, og om processen skabte den form for dialog og vidensdeling, som løsningsforslaget forudsætter.",
+    "createdAt": "2026-12-09T14:55:48.377Z",
+    "updatedAt": "2026-12-09T14:55:48.377Z",
+    "authorRef": 7,
+    "categories": [
+     "PROCESS",
+     "Styringsværktøj"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Fælles om fysiske rammer og rengøring",
+  "challengeDescription": "Gennem vores arbejde med casen er vi blevet bekræftet i, at der på afdelingen opleves vedvarende udfordringer i forhold til afdelingens fysiske rammer, herunder rengøring, orden og vedligehold. Selvom dette umiddelbart kan fremstå som en praktisk driftsopgave, viser erfaringer på afdelingen, at rammerne har direkte betydning for både patientsikkerhed og deres tryghed på afdelingen samt personalets faglige stolthed og arbejdsglæde. Afdelingens udfordringer med de fysiske rammer påvirker derfor både sundhedspersonale, rengøringspersonale og patienter på afdelingen.",
+  "importanceDescription": "Vores samtaler med personalet på afdelingen viser altså, at utilfredsstillende rengøring og orden har konsekvenser for både patientsikkerheden og afdelingens personale, da det resulterer i frustration, usikkerhed og unødige spændinger mellem personalegrupperne. Disse erfaringer fra de første møder med felten og personalet understøtter problemets brede relevans.",
+  "freeText": "Vi ser altså problemet med rengøring og de fysiske rammer som et symptom på et underliggende samarbejds- og kommunikationsproblem, der både findes på ledelsesniveau og i den daglige praksis ‘på gulvet’. Da samarbejdet og kommunikationen dog allerede er der i en vis form og i et vist omfang, er vores ærinde således ikke at innovere - at skabe helt ny social ‘infrastruktur’ - men at vedligeholde, udvide og styrke den eksisterende.",
+  "dataText": "Feltarbejde på karkirurgisk afdeling.\nInterviews i felten med sygeplejersker og rengøringspersonale. Fokusgruppeinterview med hygiejneansvarlig og sygeplejerske. Solointerview med sygeplejerske. Feltarbejde på tavlemøde og fokusgruppe med rengøringspersonale. Interview med rengøringschef. Interview med oversygeplejerske og chefsygeplejerske. Fokusgruppe med rengøringspersonale og sygeplejerske.",
+  "sector": "PUBLIC",
+  "organizationType": "HOSPITAL",
+  "createdAt": "2026-12-09T17:10:23.287Z",
+  "updatedAt": "2026-12-09T17:10:23.287Z",
+  "contactName": "Frederik Jørgensen",
+  "contactEmail": "frederik.joergensen@example.dk",
+  "contactTitle": "Innovationskonsulent",
+  "contactOrganization": "Region Testsjælland Hospital",
+  "contactPublic": false,
+  "tags": [
+   "Rengøring",
+   "Patientsikkerhed",
+   "Tværfagligt Samarbejde",
+   "Ansvarsfordeling",
+   "Vedligehold"
+  ],
+  "barriers": [
+   "Asymmetri i tid og arbejdsgange",
+   "Forskellige problemforståelser på tværs af faggrupper",
+   "Mangel på sociale bånd mellem faggrupper",
+   "Organisatoriske siloer og manglende kommunikation",
+   "Uklare ansvarsområder"
+  ],
+  "solutions": [
+   {
+    "title": "En ny mødestruktur + rengøringstelefon i dagvagten",
+    "solutionDescription": "PRIMÆR LØSNING: \r\nFor at imødekomme dette (problem), introducerer vi med løsningsforslaget en kvartalsvis mødestruktur, med det formål at skabe systematisk tilbagevendende kontaktflader mellem de to afdelinger. På mødet, som vil blive afholdt hvert tredje måned, deltager rengøringschefen og chefsygeplejersken. Her vil det være en fast mødedagsorden, der kommer omkring perspektiver fra de respektive faggrupper samt et fælles identificeret opmærksomhedspunkt, der skal være for personalets og chefernes øje i de efterfølgende tre måneder, inden endnu et kvartalsmøde bliver afholdt.\r\n\r\nSEKUNDÆR LØSNING:\r\nMed udgangspunkt i denne erfaring er vores sekundære løsningsforslag, at dagvagterne ligeledes udstyres med en rengøringstelefon, eftersom det tilsyneladende også er et problem at komme i kontakt med rengøringspersonalet i dagvagten. Det er vores tese at en telefon i dagvagten vil forkorte distancen mellem de to faggrupper, mindske situationer hvor sygeplejersker opgiver at finde rengøringspersonale og dermed sikre at færre opgaver falder i ingenmandsland.",
+    "freeText": "Hvis lederne i dette forum ikke formår at indgå i kompromissøgende forhandlinger om faggruppernes respektive problemforståelser, risikerer processen imidlertid at blive indholdstom og i værste fald kontraproduktiv. Under disse omstændigheder er der risiko for, at de forståelsesforskelle, som vi har identificeret som en barriere, snarere forstærkes, idet forummet i praksis kan udvikle sig til en arena for positionering frem for et rum for fælles meningsskabelse. Derudover kræver det vidensflow, som vi med løsningen har til hensigt at skabe, at der insisteres på at afsætte tid på personalemøderne til deling af perspektiver og evaluering. Det bliver tydeligt her, at løsningen skal “ejes” og prioriteres af afdelingens ledelseslag.",
+    "isTested": true,
+    "testingText": "PRIMÆR LØSNING:\r\nDet bør også ekspliciteres, at vi har afprøvet løsningen i et fokusgruppeinterview med både sygeplejersker og rengøringspersonale. Her gav informanterne positive tilbagemeldinger på idéen om at styrke kommunikationen på tværs af faggrupperne.\r\n\r\nSEKUNDÆR LØSNING: \r\nLøsningen blev drøftet i forbindelse med fokusgruppeinterviewet med deltagelse af både sygeplejersker og rengøringspersonale, hvor informanterne gav tilbagemeldinger på idéens anvendelighed.",
+    "createdAt": "2026-12-10T10:03:36.209Z",
+    "updatedAt": "2026-12-10T10:03:36.209Z",
+    "authorRef": 7,
+    "categories": [
+     "Mødestruktur",
+     "Kommunikation"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Manglende elevengagement på Frederiksborg Gymnasium",
+  "challengeDescription": "Vi arbejder med elevengagement i frivillige aktiviteter og foreninger på et dansk gymnasie. Mange i lærerstaben og ledelsen oplever, at det går ned af bakke hvad angår antallet af elever, der engagerer sig i frivillige fællesskaber på gymnasiet uden for skoletid. ",
+  "importanceDescription": "På sigt vil traditioner gå tabt og en vis grad af solidaritet og fællesskabsbyggende initiativer kan frygtes at forringes.",
+  "freeText": ".",
+  "dataText": "Interviews\nFokusgrupper\nFeltobservation",
+  "sector": "PUBLIC",
+  "organizationType": "HIGHSCHOOL",
+  "createdAt": "2026-12-07T12:22:07.362Z",
+  "updatedAt": "2026-12-07T12:22:07.362Z",
+  "contactName": "Søren Madsen",
+  "contactEmail": "soeren.madsen@example.dk",
+  "contactTitle": "Innovationskonsulent",
+  "contactOrganization": "Testrup Gymnasium",
+  "contactPublic": false,
+  "tags": [
+   "Gymnasium",
+   "Frivillighed",
+   "Skoleledelse",
+   "Elevdeltagelse"
+  ],
+  "barriers": [
+   "Tid",
+   "Mod",
+   "Oplysning"
+  ],
+  "solutions": [
+   {
+    "title": "Klubbazar",
+    "solutionDescription": "Vi foreslår, at skolen afholder en klubbasar-dag. Her skal elever, der engagerer sig, stå i boder og sælge deres foreninger og initiativer til andre elever. Samtidig skal lærere, der faciliterer lærerstyrede aktiviteter også have deres initiativer med i boderne. Arrangementet lægges i begyndelsen af skoleåret; helst efter 3-4 uger efter sommerferien. På den måde kan klubber og initiativer tidsligt engagere nye elever i deres aktiviteter. ",
+    "freeText": "",
+    "isTested": true,
+    "testingText": "Prototypen er testet med fokusgrupper med elever på Frederiksborg Gymnasium.\r\nPrototypen bestod af moodboard og tankeeksperiment.",
+    "createdAt": "2026-12-07T12:24:42.692Z",
+    "updatedAt": "2026-12-07T12:24:42.692Z",
+    "authorRef": 7,
+    "categories": [
+     "Initiativdag",
+     "Oplysningskampagne"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Engangsbesøg i Ventilen",
+  "challengeDescription": "Ventilen (som er en NGO der bekæmper ensomhed blandt unge ved fx at have mødesteder, hvor unge der kender til ensomhed, kan mødes) har mange engangsbesøg, altså unge som kommer en gang, men aldrig kommer igen.\n\nProblemformulering: Hvordan kan Ventilen Danmark mindske andelen af engsangsbesøg i deres mødesteder?\n",
+  "importanceDescription": "Ensomhed er et voksende problem blandt danske unge, derfor vækker det undren hos Ventilen, at en del af de unge, der har fundet modet til at opsøge tilbuddet, ikke vender tilbage efter deres første besøg. Det er problematisk, hvis unge, der potentielt kunne have haft gavn af Ventilens fællesskab, fravælger tilbuddet, inden de reelt har haft mulighed for at opleve dets kvaliteter.",
+  "freeText": "",
+  "dataText": "Vi har været ude i tre mødesteder og lave fokusgrupper og gruppeinterviews med unge og frivillige samt lavet observation af en indledende samtale med en ung og observeret 2 mødegange. Det blev her tydeligt for os hvilken rolle de frivillige har ift. facilitere fællesskabet og give den gode velkomst for nye unge i mødestedet. Flere frivillige var betænkelige ved at sige “vi håber at se dig igen” til unge som kom første gang. Den invitation synes vi er helt central, hvorfor vores løsning prøver at invitere de frivillige til den praksis.",
+  "sector": "PRIVATE",
+  "organizationType": "NGO",
+  "createdAt": "2026-12-07T10:03:37.473Z",
+  "updatedAt": "2026-12-07T15:33:23.597Z",
+  "contactName": "Anne Pedersen",
+  "contactEmail": "anne.pedersen@example.dk",
+  "contactTitle": "Projektleder",
+  "contactOrganization": "Foreningen Testhjælp",
+  "contactPublic": true,
+  "tags": [
+   "NGO",
+   "Anonymitet",
+   "Fællesskaber",
+   "Engangsbesøg",
+   "Paradoks"
+  ],
+  "barriers": [
+   "Anonymitetsprincip",
+   "Sårbargruppe",
+   "Manglende viden"
+  ],
+  "solutions": [
+   {
+    "title": "Velkomstbrev",
+    "solutionDescription": "Vores løsning består af et velkomstbrev, som udleveres til nye unge ved deres første besøg i Ventilen. Velkomstbrevet har et tredelt formål, der imødekommer henholdsvis de unge, Ventilen som organisation og de frivillige.\r\nFor de unge skal brevet skabe tryghed, formidle relevant information og fungere som en invitation til at komme igen. Brevets indhold tager afsæt i de unges egne udsagn om, hvad de gerne ville have vidst, og hvilke bekymringer de havde inden deres første besøg.\r\nFor Ventilen som organisation skal brevet skabe mulighed for at indsamle anonym feedback og dermed opnå indsigt i potentielle årsager til engangsbesøg og barrierer for at vende tilbage. Dette gør vi gennem en QR kode til et anonymt spørgeskema. Dette er særligt relevant, da Ventilens anonymitetsprincip begrænser organisationens muligheder for at følge op på de unge efter deres første besøg.\r\n\r\nEndelig skal brevet fungere som et konkret redskab for de frivillige, der giver dem en naturlig anledning til at henvende sig til nye unge, inden de går hjem.",
+    "freeText": "",
+    "isTested": true,
+    "testingText": "Vi har testet brevets indhold med en survey, som er blevet sendt ud til de  mødesteder, vi har besøgt. \r\nVi har fået besvarelser fra 7 unge og 4 frivillige. 100% oplever, at brevet indeholder den nødvendige information. 6 ud af 7 unge ville blive glade for at modtage brevet som ny i Ventilen. 1 ung har svaret hverken enig eller uenig. 100% Finder sproget og tonen i brevet passende. 100% Finder det meningsfuldt at skulle uddele brevet. I surveyen havde vi desuden nogle åbne spørgsmål, hvor de kunne give inputs til brevet. Her var der en ung, der skrev, at en bekymring, der fyldte inden første besøg, var om der var grupperinger. Det førte til, at vi i brevet fremhævede, at fællesskabet var inkluderende og åbent for alle.\r\n",
+    "createdAt": "2026-12-07T10:08:15.885Z",
+    "updatedAt": "2026-12-07T10:08:15.885Z",
+    "authorRef": 18,
+    "categories": [
+     "Velkomstbrev",
+     "Survey",
+     "Frivilligværktøj",
+     "Ny praksis"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Fællesskaber i acceleration – et innovationsprojekt med konsulenterne fra Sopra",
+  "challengeDescription": "Hvordan kan vi skabe sammenhængskraft og oplevelser af resonans i Sopra, når vi arbejder hybridt og i et stigende tempo? Og er det overhovedet muligt og meningsfuldt for os at tale om resonans og resonansfællesskaber som en organisatorisk strategi – eller peger vores konkrete praksis på, at vi bør lede efter andre begreber og praksisser, der bedre griber det, vi savner og har brug for?",
+  "importanceDescription": "Sopra har de seneste år oplevet stærk vækst, flere formater og stigende kompleksitet i hverdagen. Vi har blandt andet i en af vores afdelinger indført ugentlige online koordineringsmøder for at holde sammen på opgaverne og give alle mulighed for at dele viden og bede om hjælp. Møderne giver overblik, men kan ikke stå alene som fundament for et stærkt fællesskab. Derfor har vi igangsat eksperimenter med nye former for samvær og læringsrum, fx medarbejderseminarer og laboratorier, hvor vi arbejder med sanser, natur og kunst for at udforske nye måder at være sammen på. Vi er inspireret af Hartmut Rosas tanker om resonans og resonansfællesskaber, og vi er optaget af, hvordan man kan bevare mening og nærvær i en branche, der præges af hurtig acceleration og stadigt flere tiltag.",
+  "freeText": "Sopra er en privat konsulentvirksomhed, stiftet i 2008. Vi arbejder på det specialiserede socialområde, hvor vi uddanner og rådgiver fagfolk, der til daglig arbejder med mennesker i udsatte positioner. De seneste tre til fire år har vi haft en markant vækst, og i dag har vi kontorer i både Aarhus og København. Vi arbejder hybridt – på kontorerne, ude hos samarbejdspartnere og online – og vores medarbejdere har mange forskellige faglige baggrunde: psykologi, sociologi, pædagogik, læring, fysioterapi m.fl.",
+  "dataText": "Fokusgruppeinterviews med 10 af medarbejderne, korresponderet med en leder og observeret hele Sopra-staben til en workshop i Køge",
+  "sector": "PRIVATE",
+  "organizationType": "Konsulenthus",
+  "createdAt": "2026-12-10T12:03:32.637Z",
+  "updatedAt": "2026-12-10T12:03:32.637Z",
+  "contactName": "Maria Madsen",
+  "contactEmail": "maria.madsen@example.dk",
+  "contactTitle": "Afdelingsleder",
+  "contactOrganization": "Testorganisation",
+  "contactPublic": true,
+  "tags": [
+   "Sammenhængskraft",
+   "Acceleration",
+   "Fællesskab",
+   "Vækst"
+  ],
+  "barriers": [
+   "Tidspres og travlhed",
+   "Selvstændige arbejdsmønstre",
+   "Geografi",
+   "Online arbejdsform",
+   "Nedprioritering af det sociale"
+  ],
+  "solutions": [
+   {
+    "title": "Konkretisering af grundfortælling",
+    "solutionDescription": "Vi mener, at grundfortællingen trænger til en konkretisering, som skal tage form som et værdisæt, der kan figurere i en medarbejderhåndbog sammen med en præsentation af medarbejderne, deres spidskompetencer, fortællinger fra konkrete arbejdsopgaver, og deres erfaringer med at løse udfordringer. På denne måde skal værdisættet blive en konkret og udtalt del af medarbejdernes faglige identitet. Vi forestiller os, at medarbejderhåndbogen udvikles i fællesskab blandt medarbejdere.\r\n\r\nI tillæg til værdisættet foreslår vi en række tiltag, som skal skabe gunstige rammer for styrkelsen af fællesskabet. Disse er målrettet deres tidspres, mangel på kendskab til kollegaernes spidskompetencer, geografisk lokalitet og Sopras solistnormer. Vi har fokuseret på tre specifikke tiltag 1) oprettelsen af et frivilligt socialt udvalg, 2) en revision af makkerordningen og 3) et øget fokus på god onboarding.",
+    "freeText": "Derfor bliver feedback og revisionscyklusser centrale i implementeringen, fordi de giver et fast\r\ngreb til at samle erfaringer og kritik op og omsætte dem til konkrete justeringer, uden at værdigrundlaget mister sin retning (IDEO 2015:157). En årlig revision eller revision ved tydelige\r\nvendepunkter i organisationens udvikling fungerer her som en organiseret måde at holde dokumentet levende og relevant, så det ikke ender som et dødt artefakt, der kun giver mening i\r\nden kontekst, det blev produceret i (Lupton 2017:4). Samtidig gør revisionsfrekvensen det muligt at fastholde en rød tråd fra workshop til hverdag, fordi den etablerer en forventning om, at\r\ngrundfortællingen ikke blot er noget, som man har, men noget, man arbejder med.",
+    "isTested": false,
+    "testingText": "En del af implementeringen af løsningsforslaget indebærer, at der bliver udført en pilottest. Pilottesten kommer til at ligge i hænderne på Sopra som organisation, da de både skal vurdere, om de mener, at vores løsningsforslag er værd at forfølge, og derefter teste det. Fremadrettet kan Sopra foretage dataindsamling af, hvordan løsningen bliver taget imod, få feedback fra medarbejderne og undersøge, hvilken effekt løsningsforslaget har på problemfelterne.",
+    "createdAt": "2026-12-10T12:10:48.754Z",
+    "updatedAt": "2026-12-10T12:10:48.754Z",
+    "authorRef": 7,
+    "categories": [
+     "Kultur",
+     "PROCESS"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Anvendelse af stregkodescanning i medicineringsprocessen på Afdeling for Nyre- og Hormonsygdomme på Rigshospitalet",
+  "challengeDescription": "Casestillerne beskriver, at der på Rigshospitalet er et system, hvor både patienter og medicinpræparater er forsynet med unikke QR-koder. Når en sygeplejerske skal udlevere medicin, skal både medicinens stregkode, patientens armbånd og medicinbægeret scannes. Selvom stregkodescanning er implementeret for at sikre, at den rigtige patient får den rigtige medicin og herigennem styrke patientsikkerheden, bliver scanningsproceduren ikke udført konsekvent af personalet. På Rigshospitalet er der gennemført flere projekter med henblik på at optimere den teknologi, der understøtter stregkodescanningen. Trods disse indsatser viser resultaterne imidlertid, at anvendelsen fortsat ligger på et utilstrækkeligt niveau, og at hospitalet derfor ikke opnår den forventede fremgang.",
+  "importanceDescription": "Af dansk patientsikkerheds årsberetning fremgår det, at langt de fleste utilsigtede hændelser (UTH’er), der finder sted på danske hospitaler omhandler medicinering. I 2024 er der indrapporteret hele 12.133 UTH’er i forhold til medicingivning, hvilket udgør over en fjerdedel af alle UTH’er fra hospitaler i 2024. Fejl i medicingivningen forringer patientsikkerheden og kan få alvorlige konsekvenser for patienterne. Ved at scanne både medicinens stregkode og patientens armbånd skal antallet af utilsigtede hændelser med medicinhåndtering gerne nedjusteres. Casen adresserer et bredere samfundsmæssigt problem, nemlig hvordan medicineringsfejl kan reduceres, patientsikkerheden styrkes og gældende lovgivning efterleves. Casen afspejler således en problematik, der gør sig gældende på tværs af sundhedssystemet.",
+  "freeText": "Dette projekt vil tage udgangspunkt i sengeafsnittet på afdelingen for Nyre- og Hormonsygdomme, som desuden også har et ambulatorium og en dagklinik. De tre afsnit har forskellige funktioner og dermed ikke ens arbejdsgange. Vi har valgt udelukkende at fokusere på sengeafsnittet, da patienterne her er indlagte, bærer identifikationsarmbånd og modtager fast medicin dagligt. Afdelingen beskæftiger sig med patienter, der har nyre- eller hormonsygdomme. Patienterne på denne afdeling er ofte komplekse og har ofte mere end én sygdom eller er transplanterede. Patienternes kompleksitet kan have en påvirkning på medicineringsprocessen og adskille sig fra andre afdelinger, da patienterne ofte skal have meget forskellig medicin.",
+  "dataText": "Syv observationer af sygeplejerskernes medicinhåndtering samt interviews med ni sygeplejersker fra afdelingen bl.a. oversygeplejersken og den SP-ansvarlige sygeplejerske.",
+  "sector": "PUBLIC",
+  "organizationType": "HOSPITAL",
+  "createdAt": "2026-12-10T10:24:54.552Z",
+  "updatedAt": "2026-12-10T13:38:06.837Z",
+  "contactName": "Frederik Pedersen",
+  "contactEmail": "frederik.pedersen@example.dk",
+  "contactTitle": "Koordinator",
+  "contactOrganization": "Region Testsjælland Hospital",
+  "contactPublic": true,
+  "tags": [
+   "Stregkodescanning",
+   "Patientsikkerhed",
+   "Registreringspraksis",
+   "Medicineringsproces",
+   "Sociale Normer"
+  ],
+  "barriers": [
+   "Manglende kendskab til håndscannerens funktioner",
+   "Ustabil teknologi og utilstrækkelige fysiske rammer for scanning",
+   "Vaner",
+   "Kultur",
+   "Oplevet tryghed i relation til patientkendskab"
+  ],
+  "solutions": [
+   {
+    "title": "Undervisning og scanningsansvarlige",
+    "solutionDescription": "På baggrund af ovenstående overvejelser og med løbende feedback fra vores kontaktpersoner på afdelingen har vi udviklet et todelt løsningsforslag. Formålet med vores løsningsforslag er at påvirke og ændre sygeplejerskernes adfærd i medicinscanningsprocessen. Konkret indebærer dette, at sygeplejerskerne konsekvent gennemfører den fulde scanningsproces fra scanning af medicin i medicinrummet til scanning af armbånd og pilleglas frem for at efterregistrere data i systemet, efter medicinen er blevet givet.\r\nDen første del af løsningsforslaget centrerer sig om at uddanne og implementere scanningsansvarlige sygeplejersker på afdelingen.\r\nVores andel del af løsningforslaget handler om at synliggøre scanningsprocenten for at skabe opmærksomhed og synliggørelse omkring korrekt scanningsproces. For at skabe opmærksomhed om afdelingens scanningsprocent og fremdrift mod målet om 95% scanning af al medicin, indfører vi en månedlig statusgennemgang samt en scanningskalender.",
+    "freeText": "Efter udvikling, test og justering af vores pretotype foreslår vi, at næste skridt er at udvikle en prototype. En prototype er et mere gennemarbejdet løsningsforslag. I vores løsningsforslag har vi udviklet et bud på en prototype ved at inkorporere feedbacken fra afdelingens kontaktpersoner. Prototypen skal testes gennem live prototyping, hvor løsningen implementeres i de faktiske omgivelser i en kortere periode for at vurdere dens funktion i praksis.\r\nFor at sikre, at løsningen forbliver relevant og værdiskabende, er det vigtigt at vedligeholde den infrastruktur, den udgør. Dette sker ved at forstå funktionen som scanningsansvarlig som en kontinuerlig del af innovationsprocessen, hvor den dagligt testes af sygeplejerskerne, der løbende giver feedback til leder og scanningsansvarlige. På den måde kan afdelingen tilpasse formatet, så det fortsat matcher sygeplejerskernes og afdelingens behov.",
+    "isTested": true,
+    "testingText": "Dernæst præsenterede vi vores pretotype for afdelingens kontaktpersoner og modtog feedback. De vurderede, at idéen om scanningsansvarlige var meningsfuld, men at ressourcerne kun rakte til fem personer. Kalenderen blev vurderet som relevant, men mere hensigtsmæssig at placere i medicinrummet fremfor personalestuen. Gennem feedbacken fik vi indblik i, hvor godt vores løsningsforslag passer til afdelingens behov, og hvorvidt funktionerne i vores løsningsforslag er mulige og ønskværdige for afdelingen.",
+    "createdAt": "2026-12-10T10:57:25.670Z",
+    "updatedAt": "2026-12-10T10:57:25.670Z",
+    "authorRef": 7,
+    "categories": [
+     "PROCESS"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Ungeinddragelse i lokaldemokratiet - We Do Democracy",
+  "challengeDescription": "I dette projekt undersøger vi, hvorfor unge til- eller fravælger at deltage og engagere sig i de lokale demokratiske deltagelsesmuligheder, der findes i deres kommune. Dette problemfelt belyses i samarbejde med vores case-stiller, den socialøkonomiske konsulentvirksomhed We Do Democracy (WDD), der allerede arbejder med problemstillingen gennem den særlige deliberative inddragelsesmetode, Borgersamling.\nWDD’s projekt bygger på erkendelsen af, at unge deltager mindre end andre aldersgrupper i klassiske demokratiske deltagelsesformater, som anvendes af kommuner for at sikre borgerinddragelse. Mange kommuner har imidlertid et stort ønske om inddragelse af unge, men har svært ved at rekruttere dem og skabe deltagelse, der opleves som meningsfuld for de unge. WDD oplever ligeledes, at det er svært at rekruttere og fastholde unge, når de afholder borgersamlinger. Når det endelig lykkes at rekruttere unge, viser det sig også, at det typisk er unge, der allerede er aktive eller allerede gør deres mening gældende i andre fora.",
+  "importanceDescription": "Litteraturgennemgangen i problemidentifikationsfasen viste, at unges demokratiske deltagelse målt ved stemmeprocent er væsentlig lavere sammenlignet med den øvrige danske befolkning (Hansen 2022). Politisk deltagelse er vigtigt, fordi forandring i demokratiske samfund afhænger af, at borgerne ytrer deres bekymringer. Som nævnt er WDD’s målgruppe unge mellem 15 og 24 år, hvad der svarer til knap 750.000 danskere (Danmarks Statistik u.å.). Når unge ikke deltager aktivt i beslutningsprocesser, øges risikoen for, at beslutninger med betydning for deres liv træffes uden deres involvering. Dette er særligt relevant på kommunalt niveau, da kommunalpolitik udgør det politiske niveau, der er tættest på borgerne.",
+  "freeText": "Ved den indledende casepræsentation var WDD allerede i gang med projektet Ung_Indflydelse – Demokrati for fremtiden. Her havde de inviteret 60 unge i aldersgruppen 15-24 år fra fem forskellige kommuner til to specialdesignede borgersamlinger samt dertilhørende møder, hvor de unge skulle arbejde med følgende spørgsmål: 1) Hvordan og hvornår ønsker unge inddragelse i lokal- og skoledemokrati? 2) Hvordan tilpasses borgersamlingsformatet, så det passer de unge bedst muligt?\nParallelt med borgersamlingerne for unge, vil WDD forbedre det eksisterende metodeværk, som i fremtiden kan bruges af kommuner og evt. civilsamfundsaktører til bedre at inddrage unge i demokratiske projekter.",
+  "dataText": "Projektets vidensindsamling har fundet sted over fem omgange. \n\nVores empiri består af feltobservationer fra to ungeborgersamlinger samt enkeltinterviews med både unge, der har deltaget i ungeborgersamlingerne, og unge, som ikke har været involveret i Ung Indflydelse.\n\nEfter den første ungeborgersamling gennemfører vi seks enkeltinterviews med unge, der har deltaget i weekenden, og som selv har henvendt sig til os om interesse i at blive interviewet.\nFor at få indsigt i perspektiver fra unge, der ikke har deltaget i ungeborgersamlingerne, gennemfører vi fire interviews med unge, som ikke har været en del af WDD’s projekt.\n\nKort efter den første ungeborgersamling deltager vi i en evalueringsworkshop med WDD og evalueringsinstituttet Social Respons. Her får vi adgang til resultaterne fra den survey, som deltagerne havde udfyldt efter ungeborgersamlingen.",
+  "sector": "PRIVATE",
+  "organizationType": "Socialøkonomisk Virksomhed",
+  "createdAt": "2026-12-16T10:10:13.690Z",
+  "updatedAt": "2026-12-16T10:10:13.690Z",
+  "contactName": "Anne Jørgensen",
+  "contactEmail": "anne.joergensen@example.dk",
+  "contactTitle": "Koordinator",
+  "contactOrganization": "Testorganisation",
+  "contactPublic": true,
+  "tags": [
+   "Demokratisk Selvtillid",
+   "Unge",
+   "Demokrati",
+   "Kommunale Initiativer",
+   "Deltagelse",
+   "Manglende Viden",
+   "Rekruttere"
+  ],
+  "barriers": [
+   "manglende viden og forståelse",
+   "eksisterende arrangementer fremstår formelle og bureaukratiske",
+   "ikke stærke sociale normer blandt unge for at deltage i politiske og demokratiske processer",
+   "unge kan føle at deres stemme ikke bliver taget seriøst"
+  ],
+  "solutions": [
+   {
+    "title": "Ung-til-Ung",
+    "solutionDescription": "Denne projektrapport præsenterer løsningsforslaget Ung-til-Ung, som er udviklet med henblik på at øge unges deltagelse i lokale demokratiske inddragelsesprojekter, herunder ungerborgersamlinger. Løsningen adresserer centrale udfordringer ved unges demokratiske deltagelse, særligt manglende kendskab til deltagelsesmuligheder, lav demokratisk selvtillid og begrænset oplevet relevans. Ung-til-Ung bygger på et peer-to-peer-princip, hvor unge selv formidler viden om demokratiske deltagelsesformer til andre unge. Kommunen etablerer et lokalt Ung-til-Ung-team bestående af unge i alderen 18-30 år, som gennem oplæg og inddragende aktiviteter besøger folkeskoler, ungdomsuddannelser og andre ungemiljøer. Formålet er at skabe genkendelighed og gøre demokratisk deltagelse mere tilgængelig og meningsfuld for målgruppen. We Do Democracy varetager uddannelsen af Ung-til-Ung-teamet og bidrager med viden om demokratiske processer, facilitering og dialogbaserede metoder. Kommunen fungerer som organisatorisk ramme og koordinerer indsatsen lokalt. Løsningen introducerer unge til demokratiske deltagelsesformer, før de modtager en eventuel formel invitation til ungeborgersamlinger i e-Boks, og har dermed karakter af en tidlig og forebyggende indsats, der skal øge sandsynligheden for senere aktiv deltagelse.",
+    "freeText": "Implementeringsfasen forudsætter desuden en systematisk tilgang til monitorering og\r\nevaluering, hvor både kvalitative og kvantitative data anvendes til løbende at vurdere\r\nløsningens effekt og udviklingspotentiale, som ved de foregående faser. Fuldskalaimplementeringen bør således forstås som en dynamisk proces, hvor kontinuerlig monitorering,\r\nfeedback og justering forbliver centrale elementer. Ved at kombinere en skalerbar\r\nimplementeringsstrategi med en løbende evalueringspraksis sikres det, at Ung-til-Ung kan\r\nfastholde både demokratisk effekt og organisatorisk bæredygtighed i takt med, at løsningen\r\nudbredes på landsplan. ",
+    "isTested": false,
+    "testingText": "Pilotundersøgelsen gennemføres i de kommuner, der allerede har deltaget i WDD’s\r\nprojekt Ung_Indflydelse, da disse kommuner besidder relevante erfaringer med\r\nungeborgersamlinger og dermed udgør et velegnet sammenligningsgrundlag. Piloten kan løbe\r\nover flere måneder og frem til udsendelsen af invitationer til den næste ungeborgersamling. I\r\ndenne periode implementeres Ung-til-Ung som en integreret del af kommunernes forberedende\r\narbejde med ungeinddragelse.\r\nEfter afslutningen af tilmeldingsfristen til den kommende ungeborgersamling kan\r\npilotundersøgelsen evalueres ved at sammenligne antallet af unge, der har takket ja til at\r\ndeltage, med deltagelsestallene fra de ungeborgersamlinger, der blev afholdt under projekt\r\nUng_Indflydelse. Denne sammenligning muliggør en kvantitativ vurdering af, hvorvidt Ungtil-Ung bidrager til øget deltagelse blandt unge efter sigtet. Samtidig kan kvalitative\r\nobservationer og feedback fra både unge, kommunale aktører og WDD anvendes til at vurdere,\r\nhvordan løsningen fungerer i praksis, og om den lever op til de forventninger, der blev\r\nformuleret i de tidligere faser. Pilotundersøgelsen fungerer dermed som et afgørende skridt i\r\novergangen fra prototype til en fuldskala-implementering",
+    "createdAt": "2026-12-16T10:23:38.699Z",
+    "updatedAt": "2026-12-16T10:23:38.699Z",
+    "authorRef": 7,
+    "categories": [
+     "SERVICE"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Ventetiden i psykiatrien - Psykiatrisk Akutmodtagelse Amager",
+  "challengeDescription": "Vores undersøgelse har til formål at forbedre oplevelsen af ventetiden for patienter i Psykiatrisk Akutmodtagelse på Amager. Vores casestiller er Copenhagen Health Innovation i samarbejde med Region Hovedstadens Psykiatri. På baggrund af casestillers problemforståelse samt vores feltbesøg og interviews i Psykiatrisk Akutmodtagelse Amager kan vi konstatere, at den lange ventetid mellem triagering og lægesamtale udgør en udfordring for både patienter og sundhedsfagligt personale.\n\nSamlet set viser problemidentifikationen, at udfordringen ikke alene handler om ventetidens længde, men også de fysiske og sociale rammer omkring ventetiden. Manglende og inkonsistent information samt uklare forventninger til ventetiden bidrager til frustration, utryghed og uønsket adfærd hos patienter, samtidig med at personalet oplever et øget pres og faglig utilstrækkelighed. Det er disse rammer for ventetiden og deres følelses- og adfærdsmæssige konsekvenser, som udgør projektets centrale problemfelt.",
+  "importanceDescription": "Ventetid i Psykiatrisk Akutmodtagelse udgør ikke blot en organisatorisk udfordring, men har væsentlige sociale og menneskelige konsekvenser for en særlig sårbar patientgruppe. Problemstillingen er sociologisk relevant, idet den analyserer samspillet mellem organisatoriske strukturer og de sociale interaktioner, der udfolder sig mellem personale og patienter.\n\nI en psykiatrisk kontekst, hvor patienter ofte befinder sig i en udsat situation, kan manglende information, passiv ventetid og utydelige rammer forstærke oplevelser af usikkerhed og marginalisering. Samtidig kan lange ventetider bidrage til moralsk belastning og faglig utilstrækkelighed blandt personalet. Dermed bliver ventetiden et institutionelt rum, hvor der opstår en dissonans mellem idealer om omsorg og de praksisser, der faktisk udspiller sig. Problemstillingen peger dermed på et bredere forbedringspotentiale i den offentlige psykiatriske service, hvor fokus ikke alene bør være effektivitet, men også kvaliteten af patienternes oplevelse af ventetiden.",
+  "freeText": "Udfordringen er størst for gult triagerede patienter, som oplever markant længere ventetider. Vores løsningsforslag er derfor målrettet denne patientgruppe, hvilket også stemmer overens med vores casestillers ønske for undersøgelsen (jf. bilag 7). Det har været afgørende, at løsningen kræver mindst mulige økonomiske og tidsmæssige ressourcer, at den ikke ændrer på eksisterende top-down-procedurer, og at den ikke lægger yderligere pres på patienter, som i forvejen er i en sårbar situation (jf. bilag 2.1, 3.1 og 3.2).\n\nPå baggrund af vores dataindsamling, herunder interviews med casestiller, patienter og relevant personale samt observationer, kan vi konstatere, at ventetiden i Psykiatrisk Akutmodtagelse Amager ved travlhed er forbundet med frustration og følelser af stress hos både patienter og personale. Personalet oplever, at de formår at oplyse patienter tilstrækkeligt, hvad angår de fysiske omgivelser i venteværelset og rammerne for ventetiden. Flere patienter har imidlertid en oplevelse af, at de ikke informeres tilstrækkeligt, hvilket medfører negative følelser og et øget behov for løbende at henvende sig til personalet.",
+  "dataText": "4 uformelle samtaler med ledelse og personale\n2 interviews med sundhedspersonale\n1 interview med sikkerhedsassistent\n3 interviews med patienter\n2 feltobservationer\n\nVi har gennemført interviews med personale i Psykiatrisk Akutmodtagelse Amager. Indledningsvist har vi mødt afdelingens oversygeplejerske og en specialkonsulent til en rundvisning og en samtale om akutmodtagelsen og udfordringerne ifm. ventetiden. Her deltog også en social- og sundhedshjælper samt en sygeplejerske, som fortalte om deres arbejde på afdelingen (jf. bilag 2.1). Derudover har vi interviewet en sikkerhedsassistent og to sygeplejersker.\n\nVi har foretaget interviews med i alt tre patienter, der har erfaring med ventetiden og den generelle proces i Psykiatrisk Akutmodtagelse, Amager. Mens ét af disse var et enkeltinterview, foregik det andet som et gruppeinterview, hvor to patienter var til stede samtidigt. \n\nVi har foretaget to observationsstudier i akutmodtagelsens venteværelse.",
+  "sector": "PUBLIC",
+  "organizationType": "HOSPITAL",
+  "createdAt": "2026-12-16T10:55:46.502Z",
+  "updatedAt": "2026-12-16T10:55:46.502Z",
+  "contactName": "Mads Hansen",
+  "contactEmail": "mads.hansen@example.dk",
+  "contactTitle": "Udviklingschef",
+  "contactOrganization": "Region Testsjælland Hospital",
+  "contactPublic": true,
+  "tags": [
+   "Ventetid",
+   "Sundhedsfagligt Personale",
+   "Nærvær",
+   "Informationsudfordring",
+   "Triagering",
+   "Fysiske Rammer",
+   "Sociale Rammer"
+  ],
+  "barriers": [
+   "Manglende/inkonsekvent information",
+   "Psykiske vanskeligheder / Overstimulering / Abstinenser",
+   "Patienternes evne til at overskue ventetiden, forstå information og opretholde rolig adfærd",
+   "De pårørendes indflydelse: Optrappe / Nedtrappe",
+   "Personalets Travlhed"
+  ],
+  "solutions": []
+ },
+ {
+  "title": "Når Vejr Data Understøtter Ledelsesbeslutninger",
+  "challengeDescription": "Nærværende rapport tager udgangspunkt i et case-samarbejde med Café Flindt & Ørsted i Ørstedsparken. Caféen er placeret i et offentligt og rekreativt byrum, og er kendetegnet ved store udsving i efterspørgslen som følge af vejr, sæson og hverdagsrytmer. Det gør planlægning af bemanding og drift både vanskelig og forretningskritisk og skaber en vedvarende organisatorisk usikkerhed, hvor selv mindre fejl hurtigt forplanter sig til økonomi, arbejdsmiljø og gæsteoplevelse.\n\nDet centrale problem er ikke variation i sig selv, men manglen på en robust måde at håndtere den på. Dialog med casestiller og dataanalyse peger på et gentaget mismatch mellem planlagt og faktisk bemandingsbehov. På dage med uventet godt vejr opstår underbemanding, hvilket medfører kø, tabt salg og et presset arbejdsmiljø. Omvendt fører dårligt vejr ofte til overbemanding, hvor lønomkostningerne stiger uden tilsvarende indtjening.",
+  "importanceDescription": "Det identificerede problem opleves konkret i caféens daglige drift og har direkte betydning for både medarbejdere, gæster og ejer. På dage hvor vejret uventet bliver godt, ændrer parkens brug sig hurtigt, og caféen oplever et markant pres på kapaciteten. Køer opstår, tempoet stiger, og medarbejderne må håndtere flere bestillinger, end bemandingen reelt kan bære. Det påvirker arbejdsmiljøet og reducerer samtidig kvaliteten af gæsternes oplevelse. På andre dage, hvor vejret udvikler sig mere ugunstigt end forventet, opstår den modsatte situation, hvor planlagt bemanding overstiger efterspørgslen, og lønomkostningerne løber uden tilsvarende indtjening.\n\nProblemet rammer flere aktører samtidigt. For medarbejderne betyder udsvingene en arbejdsdag, der skifter mellem høj belastning og oplevelsen af ineffektivitet. For gæsterne påvirker bemandingen direkte oplevelsen af flow, ventetid og service, hvilket har betydning for, om caféen vælges til eller fra. For ejeren er konsekvenserne umiddelbare og økonomiske. Caféen opererer med små marginer, og gentagne fejlskøn i bemandingen har direkte indvirkning på lønprocent og driftsresultat.",
+  "freeText": "Café Flindt og Ørsted er beliggende i Ørstedsparken i København og udgør et halvoffentligt, rekreativt byrum, hvor gæsters adfærd i høj grad formes af omgivelserne. Caféens selvforståelse er, ifølge indehaveren, at fungere som parkens naturlige forlængelse: et sted, man kan komme spontant, ofte og uden større omkostninger. Værditilbuddet bygger på tilgængelighed, stabil kvalitet og en uformel atmosfære, hvilket gør caféen særligt attraktiv for lokale beboere.\n\nGennem dialog med caféejeren samt kvantitativ analyse af historiske omsætningsdata har vi identificeret, at caféens indtjening i overvejende grad bæres af stamgæster frem for turister. Caféen oplever derfor ikke øget omsætning i klassiske turistsæsoner, men derimod fald i perioder, hvor de lokale brugere formodes at være bortrejst, eksempelvis i påsken. Efterspørgslen er således tæt koblet til lokale hverdagsrytmer frem for en simpel sæson-logik.",
+  "dataText": "Kvantitativ analyse af historiske omsætningsdata\nDialog og feedbackmøder med caféejeren\n",
+  "sector": "PRIVATE",
+  "organizationType": "Café",
+  "createdAt": "2026-12-16T11:17:48.545Z",
+  "updatedAt": "2026-12-16T11:17:48.545Z",
+  "contactName": "Mads Madsen",
+  "contactEmail": "mads.madsen@example.dk",
+  "contactTitle": "Afdelingsleder",
+  "contactOrganization": "Testorganisation",
+  "contactPublic": false,
+  "tags": [
+   "Bemandingsplanlægning",
+   "Variation i efterspørgsel",
+   "Vejrforhold",
+   "Arbejdsmiljø",
+   "Bemanding",
+   "Løn",
+   "Ledelse"
+  ],
+  "barriers": [
+   "Information fragmenteret",
+   "Beslutningsmæssig kompleksitet",
+   "Tidsmæssig forskydning i feedback"
+  ],
+  "solutions": [
+   {
+    "title": "Udvikling af en beslutningsstøttende forecastmodel",
+    "solutionDescription": "Vores løsningsforslag er udviklingen og implementeringen af en datadrevet forecastmodel, der fungerer som beslutningsstøtteværktøj i caféens daglige drift. Løsningen kombinerer sociologisk indsigt i byrum og situeret adfærd med en machine learning model, der estimerer forventet dagsomsætning og bemandingsbehov baseret på kontekstuelle faktorer som temperatur, nedbør, solskinstimer, ugedag, sæson og historiske mønstre. Modellen omsætter komplekse og usikre forhold til konkrete prognoser, der kan handles ud fra. Formålet er herved ikke at erstatte ledelsens erfaring eller beslutningsrum, men at supplere med et systematisk og gennemsigtigt grundlag for beslutningstagning. Dermed reduceres afhængigheden af ad hoc-vurderinger, og potentielt set opnår caféen en mere robust bemanding og bedre ressourceudnyttelse.\r\n\r\nGrundidéen i løsningen er at etablere et fremadskuende beslutningsrum for caféens ledelse. Løsningen består af en forecastmodel, der kombinerer historiske omsætningsdata med aktuelle vejrudsigter og kalenderinformation for at forudsige den kommende dags omsætning samt det deraf afledte bemandingsbehov målt i medarbejdertimer.",
+    "freeText": "Modellen tager ikke højde for alle forhold, som eksempelvis uforudsete events i parken eller særlige personalemæssige hensyn, og netop derfor er den menneskelige vurdering fortsat central.\r\nSammenligningen mellem trænings- og testperformance indikerer samtidig, at modellen udviser en vis grad af overfitting, idet præcisionen falder på data, den ikke er trænet på.\r\nImplementeringen tydeliggør samtidig løsningens begrænsninger. Forecastmodellen reducerer usikkerhed, men kan ikke indfange sociale hændelser, stemninger eller situerede vurderinger i driften. Den erstatter derfor ikke ledelsesmæssig dømmekraft, men kvalificerer den ved at skabe et mere stabilt beslutningsgrundlag.",
+    "isTested": true,
+    "testingText": "For at sikre, at modellen ikke blot passer godt på historiske data, men også kan bruges til at forudsige fremtidig omsætning, blev datasættet opdelt i tre dele: et træningssæt (70%), et valideringssæt (20%) og et testsæt (10%). Denne opdeling gør det muligt løbende at justere modellen og efterfølgende teste den på data, den ikke har “set” før, hvilket reducerer risikoen for overfitting.\r\n\r\nModellens performance blev herefter vurderet ved hjælp af MAE og RMSE, som angiver hvor store fejl, der i gennemsnit er i omsætningsforudsigelsen (i kr.), samt R 2 , der viser hvor stor en del af variationen i omsætningen modellen er i stand til at forklare (Shmueli et al., 2023).\r\n\r\nVed validering på out-of-sample data (test-sættet) observeres imidlertid et dekrement i R 2 til 0,79, samt en stigning i Mean Absolute Error (MAE) fra 3.002 til 4.266. Denne diskrepans mellem in-sample og out-of-sample resultater er symptomatisk for en vis grad af overfitting. På trods af dette performance-tab udviser modellen en substantiel prædiktiv validitet, idet den formår at redegøre for knap 80 % af variansen i omsætningen på uset data.",
+    "createdAt": "2026-12-16T11:23:11.562Z",
+    "updatedAt": "2026-12-16T11:23:11.562Z",
+    "authorRef": 7,
+    "categories": [
+     "SERVICE"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Når støtten ikke følger eleven - Handelsskole som case",
+  "challengeDescription": "Denne opgave er baseret på et case-samarbejde med en handelsskole, hvor de har udfordringer med organiseringen af SPS på deres erhvervsuddannelser.\nHvad forhindrer, at eux- og eud-elever med støttebehov på business-linjen modtager SPS på deres hovedforløb, og hvordan kan skolens SPS-ledelse, støttegivere og lærepladskonsulent kvalificere deres håndtering af SPS i overgangen mellem grundforløb og hovedforløb?\n\nSamlet set peger analysen på, at manglende organisering, elevrelaterede barrierer og begrænset inddragelse af virksomheder tilsammen hæmmer en velfungerende SPS-indsats på hovedforløbet. Skolens fravær af styringsteknologier betyder, at elevernes støttebehov ikke synliggøres og dermed ikke omsættes til handling. Samtidig begrænses elevernes mulighed for at opsøge støtte af subjektive normer og lav opfattet adfærdskontrol, hvilket medfører tilbageholdenhed af frygt for negative konsekvenser. Endelig udfordres indsatsen af, at virksomhederne opererer ud fra andre mål og incitamenter end skolen. Tilsammen skaber disse forhold et komplekst problemfelt, som kalder på innovative løsninger.",
+  "importanceDescription": "I Danmark har der de sidste par år været et markant offentligt og politisk fokus på manglen på faglært arbejdskraft. I arbejdsstyrken forventes antallet af faglærte at falde med omkring 81.000 personer fra 2022 til 2032 (Kyed, 2022, s. 2). Det afspejler sig blandt andet i, at det gennemsnitlige frafald på tværs af erhvervsuddannelser er på 36 pct. (Schoop et al., 2023, s. 7).\n\nDisse problemstillinger kalder samlet set på innovation, der kan understøtte inkluderende uddannelsesforløb og fastholdelse blandt elever på erhvervsuddannelser.\nSamlet set peger både eksisterende undersøgelser og vores empiri på, at elever med funktionsnedsættelser kan møde udfordringer og er frafaldstruede i situationer, hvor de ikke modtager den tilpassede støtte, især i forbindelse med overgange i uddannelsesforløbet.",
+  "freeText": "SPS er en betegnelse for den statslige specialpædagogiske støtteordning, som administreres af Styrelsen for Undervisning og Kvalitet (Ministeriet for Børn, Undervisning og Ligestilling, 2016). SPS har til formål at sikre, at alle elever og studerende har lige muligheder for at gennemføre en uddannelse uanset eventuelle funktionsnedsættelser og særlige behov.\n\nProjektets interessenter omfatter elever på eud og eux, der modtager SPS, støttegivere, lærere, lærepladskonsulenter, elevansavarlige og SPSvejleder samt ledelsen, idet alle disse aktører er i berøring med SPS.\nVi har dog ikke haft mulighed for at tale med elevansvarlige i denne undersøgelse, og deres rolle belyses derfor gennem andenhåndsberetninger.",
+  "dataText": "Feltobservation\n3 kvalitative interviews og observationer af støttegivere, lærepladskonsulent og elever\nSparring med eksperter på området\nEn workshop - Deltagerne bestod af en elev, der modtager SPS, en leder, to støttegivere og en lærepladskonsulent",
+  "sector": "PUBLIC",
+  "organizationType": "Uddannelsesinstitution",
+  "createdAt": "2026-12-16T12:09:46.861Z",
+  "updatedAt": "2026-12-16T12:09:46.861Z",
+  "contactName": "Søren Pedersen",
+  "contactEmail": "soeren.pedersen@example.dk",
+  "contactTitle": "Projektleder",
+  "contactOrganization": "Testorganisation",
+  "contactPublic": false,
+  "tags": [
+   "Specialpædagogisk Støtte",
+   "Erhvervsuddannelser",
+   "Undervisningsforløb",
+   "Funktionsnedsættelser",
+   "Organisering"
+  ],
+  "barriers": [
+   "Uvidenhed om mulighed for at modtage støtte",
+   "Ressourcemangel",
+   "Nervøsitet for at udtrykke behov for støtte",
+   "Arbejdsbegrænsende stigma vedr. diagnoser",
+   "GDPR"
+  ],
+  "solutions": []
+ },
+ {
+  "title": "Fra Mesterlære til Akademisk uddannelse - Ambulancetjenesten",
+  "challengeDescription": "Med etableringen af den nye professionsbachelor i paramedicinsk behandling, som udrulles blandt andet hos UCN i 2027 (UCN, 2025), står ambulanceorganisationen over for en omfattende transformation i forbindelse med dette paradigmeskift (Copenhagen Health Care, 2025). Det rejser et centralt spørgsmål om, hvorvidt implementeringen vil udløse et kritisk forventningsgab, når de akademisk uddannede studerende for alvor træder ind i en drift, der historisk er formet af EUD og mesterlæretraditioner. Vil den kulturelle friktion mellem erfaringsbaseret tavs viden og kravet om eksplicit videnskabelig refleksion blive en barriere for samarbejdet i det akutte og mobile arbejdsmiljø? Spørgsmålet bliver dermed, hvordan der kan designes en bro mellem disse logikker, så social asymmetri ikke blokerer for læring.",
+  "importanceDescription": "Problemet er relevant, fordi det udspiller sig i konkrete arbejdssituationer og får konsekvenser for både studerende, erfarne reddere og organisationens mulighed for at realisere professionsbacheloruddannelsens ambitioner i praksis. Set med Abbott (1988) som prisme handler overgangen ikke kun om et nyt curriculum, men om jurisdiktion, altså hvem der har legitim ret til at definere, hvad opgaven er, hvordan den skal begrundes, og hvilke former for faglighed der tæller i situationen (Abbott, 1988). Når professionsbachelorens refleksive krav møder en drift, hvor faglighed ofte realiseres som situeret dømmekraft under tidspres, kan der opstå et forventningsgab, der både påvirker læringens muligheder og relationens stabilitet.\nSamlet set er problemet relevant, fordi et forventningsgab kan fungere som en barriere for organisatorisk læring. Hvis refleksion kun kan finde sted, når der tilfældigvis er ro og social opbakning, risikerer professionsbacheloruddannelsens refleksive kompetencer enten at blive marginaliseret i praksis eller at udløse indirekte modstand, som gør vejledningen mere skrøbelig (Bilag G, s. 6, l. 16-21 ).",
+  "freeText": "Ambulancetjenesten er midt i en professionaliseringsproces, hvor overgangen fra en EUD baseret mesterlæretradition til en professionsbacheloruddannelse ikke kun ændrer uddannelsesformen, men også forskyder kriterierne for, hvad der anerkendes som legitim faglighed. I materialet viser det sig som en friktion mellem to nødvendige læringsrationaler, som i praksis konkurrerer om tid, opmærksomhed og autoritet.\n\nDet første rationale er mesterlære, hvor kompetence udvikles gennem deltagelse i drift, gentagelse, tempo og situeret dømmekraft. Det andet rationale er professionsbachelorens refleksive krav, hvor faglighed også skal kunne begrundes, italesættes og kobles til begreber, læringsmål og dokumentationsformer. Interviewmaterialet peger på, at forventninger til hvad man skal kunne, og hvordan man skal lære, ikke altid er afstemt mellem den studerende, makkeren og de organisatoriske rammer for vejledning (Bilag C, s.2 l. ll-24).",
+  "dataText": "7 semistrukturerede interviews med:\nAmbulancereddere, paramedicinere, kliniske vejledere og ledelse, rekrutteret via casestiller",
+  "sector": "PUBLIC",
+  "organizationType": "HOSPITAL",
+  "createdAt": "2026-12-16T13:47:05.421Z",
+  "updatedAt": "2026-12-16T13:47:05.421Z",
+  "contactName": "Louise Andersen",
+  "contactEmail": "louise.andersen@example.dk",
+  "contactTitle": "Projektleder",
+  "contactOrganization": "Region Testsjælland Hospital",
+  "contactPublic": true,
+  "tags": [
+   "Professionsbacheloruddannelsen",
+   "Mesterlæretradition",
+   "Tavs Viden",
+   "Forventningsgab",
+   "Fragmenteret Læringsrum",
+   "Drift"
+  ],
+  "barriers": [
+   "Refleksion et forhandlingsspørgsmål, som ofte taber til driftens logik",
+   "Ambulancens materialitet",
+   "Friktion mellem handlingsviden og refleksiv viden",
+   "Social og økonomisk risiko ved akademisering og formel uddannelse"
+  ],
+  "solutions": []
+ }
+]

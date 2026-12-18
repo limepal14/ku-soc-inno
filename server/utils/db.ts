@@ -20,7 +20,9 @@ export type Transaction = PgTransaction<
 >;
 
 const pgUri = process.env.DATABASE_URL as string;
-const queryClient = postgres(pgUri, {});
+// prepare: false keeps this working behind Supabase's transaction pooler (port 6543),
+// which does not support prepared statements. Harmless on a direct/session connection.
+const queryClient = postgres(pgUri, { prepare: false });
 // const queryClient = new pg.Client({
 //   connectionString: process.env.DATABASE_URL as string,
 // });
