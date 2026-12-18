@@ -1,6 +1,7 @@
+<!-- @uxid app/components/ResetPasswordForm.vue::ResetPasswordForm -->
 <template>
   <div>
-    <form class="flex flex-col gap-y-3" @submit.prevent="onSubmit">
+    <form data-eval-moment="evm-21rc2aoq6db" class="flex flex-col gap-y-3" @submit.prevent="onSubmit">
       <label for="newPassword">Nyt password</label>
       <UInput
         id="newPassword"

@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/login.vue::LoginPage -->
 <template>
   <div />
 </template>

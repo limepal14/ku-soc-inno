@@ -1,3 +1,4 @@
+<!-- @uxid app/components/BarrierItem.vue::BarrierItem -->
 <template>
   <div
     :key="barrier"

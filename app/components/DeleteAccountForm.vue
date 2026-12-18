@@ -1,3 +1,4 @@
+<!-- @uxid app/components/DeleteAccountForm.vue::DeleteAccountForm -->
 <template>
   <div>
     <div>
@@ -11,7 +12,7 @@
     </div>
     <div class="flex flex-col gap-6">
       <div>
-        <UButton
+        <UButton data-eval-moment="evm-0yftud5fwir"
           class="cursor-pointer"
           variant="subtle"
           color="error"

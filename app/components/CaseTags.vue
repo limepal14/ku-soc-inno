@@ -1,3 +1,4 @@
+<!-- @uxid app/components/CaseTags.vue::CaseTags -->
 <template>
   <div class="flex gap-1.5 items-center">
     <div v-if="c">

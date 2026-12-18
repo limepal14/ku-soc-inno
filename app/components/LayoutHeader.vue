@@ -1,3 +1,4 @@
+<!-- @uxid app/components/LayoutHeader.vue::LayoutHeader -->
 <template>
   <UHeader class="bg-gray-100">
     <template #title>

@@ -1,3 +1,4 @@
+<!-- @uxid app/components/CaseBrowser.vue::CaseBrowser -->
 <template>
   <div>
     <!-- Search form -->

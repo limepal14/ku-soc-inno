@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/profile.vue::ProfilePage -->
 <template>
   <UContainer class="mt-12 mb-16 2xl:mt-16">
     <PageTitle>Profil</PageTitle>

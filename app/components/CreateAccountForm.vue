@@ -1,5 +1,6 @@
+<!-- @uxid app/components/CreateAccountForm.vue::CreateAccountForm -->
 <template>
-  <form class="flex flex-col gap-y-3" @submit.prevent="onSubmit">
+  <form data-eval-moment="evm-0y91zot6jm1" class="flex flex-col gap-y-3" @submit.prevent="onSubmit">
     <label for="emailInput">Email</label>
     <UInput id="emailInput" v-model="email" name="email" placeholder="Email" />
     <label for="passwordInput">Password</label>

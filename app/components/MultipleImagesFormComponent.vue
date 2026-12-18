@@ -1,3 +1,4 @@
+<!-- @uxid app/components/MultipleImagesFormComponent.vue::MultipleImagesFormComponent -->
 <template>
   <div>
     <UFileUpload

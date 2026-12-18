@@ -1,3 +1,4 @@
+<!-- @uxid app/components/OrganizationSectorInput.vue::OrganizationSectorInput -->
 <template>
   <div class="relative flex items-center">
     <UInputMenu

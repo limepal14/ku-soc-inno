@@ -1,3 +1,4 @@
+<!-- @uxid app/components/FancyImageModal.vue::FancyImageModal -->
 <template>
   <UModal
     :close="{ onClick: () => emit('close', false) }"

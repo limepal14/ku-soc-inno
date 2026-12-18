@@ -1,3 +1,4 @@
+<!-- @uxid app/components/CaseSearchResultCard.vue::CaseSearchResultCard -->
 <template>
   <UPageCard :title="shownCase.title" variant="subtle">
     <div class="flex gap-1.5 relative">

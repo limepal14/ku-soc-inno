@@ -1,3 +1,4 @@
+<!-- @uxid app/components/ClearInputButton.vue::ClearInputButton -->
 <template>
   <div class="h-full absolute right-9 z-10">
     <span

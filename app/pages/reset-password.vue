@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/reset-password.vue::ResetPasswordPage -->
 <template>
   <div>
     <UContainer v-if="error" class="mt-12 mb-16 2xl:mt-16">

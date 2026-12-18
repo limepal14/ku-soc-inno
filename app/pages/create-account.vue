@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/create-account.vue::CreateAccountPage -->
 <template>
   <div />
 </template>

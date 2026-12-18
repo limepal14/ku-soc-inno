@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/cases/[caseId]/solutions/[solutionId]/index.vue::CasesCaseIdSolutionsSolutionIdPage -->
 <template>
   <UContainer class="mt-12 mb-16 2xl:mt-16">
     <div class="flex justify-between">

@@ -1,3 +1,4 @@
+<!-- @uxid app/components/ForgotPasswordModal.vue::ForgotPasswordModal -->
 <template>
   <UModal
     :close="{ onClick: () => emit('close', false) }"

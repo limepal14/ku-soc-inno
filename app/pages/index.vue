@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/index.vue::HomePage -->
 <template>
   <div>
     <UPageHero

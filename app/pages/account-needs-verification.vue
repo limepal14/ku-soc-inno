@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/account-needs-verification.vue::AccountNeedsVerificationPage -->
 <template>
   <UContainer class="pt-9">
     <div v-if="!hasSentMail" class="mb-6">

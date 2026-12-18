@@ -1,5 +1,6 @@
+<!-- @uxid app/components/SolutionForm.vue::SolutionForm -->
 <template>
-  <UForm
+  <UForm data-eval-moment="evm-034hxw3qkl4"
     :schema="createSolutionSchema"
     :state="state"
     :validate-on="['input', 'change', 'blur']"

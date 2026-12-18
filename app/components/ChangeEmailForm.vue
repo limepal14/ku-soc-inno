@@ -1,3 +1,4 @@
+<!-- @uxid app/components/ChangeEmailForm.vue::ChangeEmailForm -->
 <template>
   <div class="flex flex-col gap-6">
     <div>
@@ -21,7 +22,7 @@
     </div>
     <div class="flex flex-col gap-6">
       <div>
-        <UButton
+        <UButton data-eval-moment="evm-0o4rc7pr8nh"
           color="info"
           variant="subtle"
           class="text-nowrap cursor-pointer"

@@ -1,3 +1,4 @@
+<!-- @uxid app/components/CaseDetails.vue::CaseDetails -->
 <template>
   <div class="[&>*>p]:font-bold flex flex-col gap-y-3">
     <div class="flex justify-between mt-3 items-center">

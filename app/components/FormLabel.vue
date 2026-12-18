@@ -1,3 +1,4 @@
+<!-- @uxid app/components/FormLabel.vue::FormLabel -->
 <template>
   <div class="flex items-center gap-x-0.5 mb-1.5">
     <label class="text-sm text-slate-700 dark:text-slate-200 flex items-center">

@@ -1,5 +1,6 @@
+<!-- @uxid app/components/CaseForm.vue::CaseForm -->
 <template>
-  <UForm
+  <UForm data-eval-moment="evm-190rdgsun5r"
     :schema="createCaseSchema"
     :state="state"
     :validate-on="['input', 'change', 'blur']"

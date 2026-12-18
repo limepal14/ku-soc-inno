@@ -1,3 +1,4 @@
+<!-- @uxid app/components/AttachmentsFormComponent.vue::AttachmentsFormComponent -->
 <template>
   <div>
     <UFileUpload

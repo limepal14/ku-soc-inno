@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/cases/[caseId]/edit.vue::CasesCaseIdEditPage -->
 <template>
   <UContainer class="mt-12 mb-16 2xl:mt-16">
     <UBreadcrumb

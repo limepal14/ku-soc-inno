@@ -1,6 +1,7 @@
+<!-- @uxid app/components/ForgotPasswordForm.vue::ForgotPasswordForm -->
 <template>
   <div>
-    <form class="flex flex-col gap-y-3" @submit.prevent="onSubmit">
+    <form data-eval-moment="evm-13d3tlttm8q" class="flex flex-col gap-y-3" @submit.prevent="onSubmit">
       <label for="emailInput">Email</label>
       <UInput
         id="emailInput"
