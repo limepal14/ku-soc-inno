@@ -1,3 +1,4 @@
+<!-- @uxid app/components/BarrierSelector.vue::BarrierSelector -->
 <template>
   <div class="w-full max-w-md space-y-4">
     <div v-if="value.length > 0" class="flex flex-col gap-2">
@@ -24,7 +25,7 @@
           search = '';
         "
       />
-      <UButton
+      <UButton data-eval-moment="evm-1ke96vg2ump"
         size="sm"
         color="secondary"
         class="bg-indigo-500"

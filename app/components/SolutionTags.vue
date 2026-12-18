@@ -1,3 +1,4 @@
+<!-- @uxid app/components/SolutionTags.vue::SolutionTags -->
 <template>
   <div class="flex gap-3">
     <UBadge

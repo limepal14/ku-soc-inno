@@ -1,3 +1,4 @@
+<!-- @uxid app/components/FancyImage.vue::FancyImage -->
 <template>
   <div
     class="h-64 w-[360px] relative transition-all rounded-md cursor-pointer overflow-hidden group shadow-sm hover:shadow-md"

@@ -1,3 +1,4 @@
+<!-- @uxid app/components/CaseCategorySelector.vue::CaseCategorySelector -->
 <template>
   <div class="w-full max-w-md space-y-4">
     <div v-if="value.length > 0" class="flex gap-2">
@@ -30,7 +31,7 @@
           }
         "
       />
-      <UButton
+      <UButton data-eval-moment="evm-1p08seqa2gl"
         size="sm"
         color="secondary"
         icon="i-mdi-plus"

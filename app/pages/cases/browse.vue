@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/cases/browse.vue::CasesBrowsePage -->
 <template>
   <UContainer class="mt-12 mb-16 2xl:mt-16 pb-14">
     <UBreadcrumb

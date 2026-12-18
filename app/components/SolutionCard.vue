@@ -1,3 +1,4 @@
+<!-- @uxid app/components/SolutionCard.vue::SolutionCard -->
 <template>
   <UPageCard class="shadow-md" variant="subtle">
     <div class="flex justify-between items-start">

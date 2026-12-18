@@ -1,3 +1,4 @@
+<!-- @uxid app/components/ChangePasswordForm.vue::ChangePasswordForm -->
 <template>
   <div class="flex flex-col gap-6">
     <div>
@@ -50,7 +51,7 @@
     </div>
     <div class="flex flex-col gap-6">
       <div>
-        <UButton
+        <UButton data-eval-moment="evm-1whm8dtk18k"
           color="info"
           variant="subtle"
           class="text-nowrap cursor-pointer"

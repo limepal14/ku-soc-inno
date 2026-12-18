@@ -1,3 +1,4 @@
+<!-- @uxid app/components/CreateAccountModal.vue::CreateAccountModal -->
 <template>
   <UModal
     :close="{ onClick: () => emit('close', false) }"

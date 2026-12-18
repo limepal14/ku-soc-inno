@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/cases/[caseId]/new-solution.vue::CasesCaseIdNewSolutionPage -->
 <template>
   <UContainer class="mt-12 mb-16 2xl:mt-16">
     <UBreadcrumb

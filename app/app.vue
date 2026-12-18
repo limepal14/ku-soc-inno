@@ -1,3 +1,4 @@
+<!-- @uxid app/app.vue::App -->
 <template>
   <div>
     <!-- TODO: research what this does -->

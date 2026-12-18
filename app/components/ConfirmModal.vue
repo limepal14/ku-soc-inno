@@ -1,3 +1,4 @@
+<!-- @uxid app/components/ConfirmModal.vue::ConfirmModal -->
 <template>
   <UModal
     :title="title"

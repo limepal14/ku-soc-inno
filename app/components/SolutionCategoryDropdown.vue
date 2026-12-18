@@ -1,3 +1,4 @@
+<!-- @uxid app/components/SolutionCategoryDropdown.vue::SolutionCategoryDropdown -->
 <template>
   <UInputMenu
     v-model="value"

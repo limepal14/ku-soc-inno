@@ -1,3 +1,4 @@
+<!-- @uxid app/components/FooterSection.vue::FooterSection -->
 <template>
   <UFooter class="bg-secondary-50 py-12">
     <div class="flex flex-col gap-12">

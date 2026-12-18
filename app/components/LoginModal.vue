@@ -1,3 +1,4 @@
+<!-- @uxid app/components/LoginModal.vue::LoginModal -->
 <template>
   <UModal
     :close="{ onClick: () => emit('close', false) }"

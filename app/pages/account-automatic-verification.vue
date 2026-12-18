@@ -1,3 +1,4 @@
+<!-- @uxid app/pages/account-automatic-verification.vue::AccountAutomaticVerificationPage -->
 <template>
   <UContainer class="mt-9">
     <div class="text-sm font-mono">

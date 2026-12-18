@@ -1,3 +1,4 @@
+<!-- @uxid app/components/PageTitle.vue::PageTitle -->
 <template>
   <div class="mt-6 mb-12 flex flex-col gap-y-1">
     <h1 class="text-3xl font-serif"><slot /></h1>

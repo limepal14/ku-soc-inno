@@ -1,5 +1,6 @@
+<!-- @uxid app/components/LoginForm.vue::LoginForm -->
 <template>
-  <form class="flex flex-col gap-y-3" @submit.prevent="onSubmit">
+  <form data-eval-moment="evm-0hp2kcouoo4" class="flex flex-col gap-y-3" @submit.prevent="onSubmit">
     <label for="emailInput">Email</label>
     <UInput
       id="emailInput"
